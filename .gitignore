@@ -1,0 +1,14 @@
+# work in progress stays local
+_wip/
+# third-party data is downloaded, never committed
+data/
+*.zip
+*.dta
+# python
+__pycache__/
+*.pyc
+.venv/
+# os and editors
+Thumbs.db
+.DS_Store
+.vscode/
