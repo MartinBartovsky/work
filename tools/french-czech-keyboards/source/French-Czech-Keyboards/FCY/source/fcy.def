@@ -1,0 +1,4 @@
+LIBRARY fcy
+ 
+ EXPORTS 
+    KbdLayerDescriptor @1

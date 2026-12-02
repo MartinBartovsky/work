@@ -14,6 +14,12 @@ I am Martin Bartovsky, an independent ERP and BI consultant working between Pari
 |---|---|---|---|
 | [france-ukraine-vote-988](dataviz/france-ukraine-vote-988/) | Sample | How each French parliamentary group voted on one resolution, and where it sits politically | Assemblée nationale roll call, Chapel Hill Expert Survey 2024 |
 
+### tools - useful utilities
+
+| Folder | Kind | What it is |
+|---|---|---|
+| [french-czech-keyboards](tools/french-czech-keyboards/) | Reusable | FCY/FCZ French characters on Czech QWERTY/QWERTZ keyboards for Windows; installer and Czech guide |
+
 ## Licence
 
 Code: MIT, see [LICENSE](LICENSE). Charts and texts: CC BY 4.0. Third-party data keeps its own terms and is not redistributed here.
