@@ -1,5 +1,9 @@
 # FCY / FCZ – French Czech Keyboards
 
+![Kocour v Paříži zápasí s klávesnicí AZERTY](images/kocour-v-parizi.png)
+
+*Ilustrace vytvořená pomocí AI.*
+
 Francouzské znaky přímo na české klávesnici pro Windows. **FCY** zachovává QWERTY, **FCZ** používá QWERTZ. Původní klávesnice zůstávají dostupné.
 
 **Autor:** Martin Bartovský · [martin@bartovsky.com](mailto:martin@bartovsky.com) · [bartovsky.com](https://bartovsky.com)
