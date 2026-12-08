@@ -1,0 +1,12 @@
+# Ideology and transitions — v0.2
+
+## Ideology
+CHES 2024 expert estimates of party leadership positions (not candidate scores): economic left/right (lrecon, 0–10), EU integration (eu_position, 1–7), and GAL–TAN (galtan, 0–10). The figure uses the first two; GAL–TAN is retained for alternate views. Values are rounded to one decimal and transcribed from https://polradar.fr/echiquier/ (CHES original release download was inaccessible in the research browser). Original study: https://www.chesdata.eu/ches-europe/ ; Rovny et al., Electoral Studies 97, 2025, doi:10.1016/j.electstud.2025.102981. The party mapping is a proxy, especially PS for Glucksmann (Place publique ally); no invented confidence whiskers. Dashed circles identify party proxies. Candidates without party data are listed outside the plot rather than given synthetic scores. Lisnard's programme supports market-oriented reform and EU cooperation with national sovereignty: https://www.unenouvelleenergie.fr/notre-programme/ and https://programmes-2027.fr/candidats/lisnard/europe/ . No individual numerical position is inferred.
+
+## Transition matrices
+2022→current: ENEF wave 4 p.31, scenario A (base 9,376), 10 published prior-vote rows × 15 candidate columns. These are row-conditional intentions among certain voters with a stated choice, conditional on recalled 2022 vote, not shares of the whole electorate. Keep <1 literally, no midpoint conversion. Published rounded cells need not sum to exactly 100. No abstention row, no compatible row weights, no weighted Sankey. The result is a heatmap.
+
+Sept→Dec 2026: ENEF pp.49–59, repeat respondents n=9,916. Only explicitly named net bilateral contributions, not gross transition counts, transcribed once per pair (17 edges). Positive contribution assigned to destination. Separate differential mobilisation; unknown cells are missing, not zero. Published residual “other” contributions not allocated. No diagonal or full stochastic transition matrix inferred. Candidate lists differ across waves. The report's p.53 Lisnard components sum to 11 pp transfer plus 2.5 pp mobilisation. Full panel transition matrix would require respondent-level data or a published complete joint table.
+
+## QA
+Original PDF text was accessible but page screenshots failed; transcribed from extracted text. Shape, duplicate edges and Lisnard component sum checked programmatically. No independent visual render verification. Sources are linked, original PDF not redistributed.

@@ -1,0 +1,529 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1720" height="1330" viewBox="0 0 1720 1330" font-family="DejaVu Sans,Arial,sans-serif"><title>France 2027: party positions and electoral transitions</title><defs><pattern id="missing" width="7" height="7" patternUnits="userSpaceOnUse"><rect width="7" height="7" fill="#f3f5f7"/><path d="M0 7L7 0" stroke="#d4dce4"/></pattern></defs>
+<rect x="0" y="0" width="1720" height="1330" fill="#fff" stroke="none"/>
+<text x="40" y="54" font-size="34" text-anchor="start" fill="#152b42" font-weight="700">FRANCE 2027 | Ideology &amp; electoral transitions</text>
+<text x="40" y="85" font-size="17" text-anchor="start" fill="#26384a" font-weight="400">CHES 2024 party proxies · ENEF wave 4, 26 Nov – 3 Dec 2026 · not a forecast</text>
+<line x1="40" y1="106" x2="1680" y2="106" stroke="#d9e0e5" stroke-dasharray=""/>
+<text x="40" y="142" font-size="23" text-anchor="start" fill="#152b42" font-weight="700">01 / Party leadership positions</text>
+<text x="40" y="167" font-size="14" text-anchor="start" fill="#26384a" font-weight="400">Candidate labels are proxies; circle area = scenario A intention</text>
+<line x1="90" y1="215" x2="90" y2="565" stroke="#d9e0e5" stroke-dasharray=""/>
+<text x="90" y="587" font-size="13" text-anchor="middle" fill="#26384a" font-weight="400">0</text>
+<line x1="220" y1="215" x2="220" y2="565" stroke="#d9e0e5" stroke-dasharray=""/>
+<text x="220" y="587" font-size="13" text-anchor="middle" fill="#26384a" font-weight="400">2</text>
+<line x1="350" y1="215" x2="350" y2="565" stroke="#d9e0e5" stroke-dasharray=""/>
+<text x="350" y="587" font-size="13" text-anchor="middle" fill="#26384a" font-weight="400">4</text>
+<line x1="480" y1="215" x2="480" y2="565" stroke="#d9e0e5" stroke-dasharray=""/>
+<text x="480" y="587" font-size="13" text-anchor="middle" fill="#26384a" font-weight="400">6</text>
+<line x1="610" y1="215" x2="610" y2="565" stroke="#d9e0e5" stroke-dasharray=""/>
+<text x="610" y="587" font-size="13" text-anchor="middle" fill="#26384a" font-weight="400">8</text>
+<line x1="740" y1="215" x2="740" y2="565" stroke="#d9e0e5" stroke-dasharray=""/>
+<text x="740" y="587" font-size="13" text-anchor="middle" fill="#26384a" font-weight="400">10</text>
+<line x1="90" y1="565" x2="740" y2="565" stroke="#d9e0e5" stroke-dasharray=""/>
+<text x="80" y="570" font-size="13" text-anchor="end" fill="#26384a" font-weight="400">1</text>
+<line x1="90" y1="506.6666666666667" x2="740" y2="506.6666666666667" stroke="#d9e0e5" stroke-dasharray=""/>
+<text x="80" y="511.6666666666667" font-size="13" text-anchor="end" fill="#26384a" font-weight="400">2</text>
+<line x1="90" y1="448.3333333333333" x2="740" y2="448.3333333333333" stroke="#d9e0e5" stroke-dasharray=""/>
+<text x="80" y="453.3333333333333" font-size="13" text-anchor="end" fill="#26384a" font-weight="400">3</text>
+<line x1="90" y1="390" x2="740" y2="390" stroke="#8495a4" stroke-dasharray="5 4"/>
+<text x="80" y="395" font-size="13" text-anchor="end" fill="#26384a" font-weight="400">4</text>
+<line x1="90" y1="331.66666666666663" x2="740" y2="331.66666666666663" stroke="#d9e0e5" stroke-dasharray=""/>
+<text x="80" y="336.66666666666663" font-size="13" text-anchor="end" fill="#26384a" font-weight="400">5</text>
+<line x1="90" y1="273.3333333333333" x2="740" y2="273.3333333333333" stroke="#d9e0e5" stroke-dasharray=""/>
+<text x="80" y="278.3333333333333" font-size="13" text-anchor="end" fill="#26384a" font-weight="400">6</text>
+<line x1="90" y1="215" x2="740" y2="215" stroke="#d9e0e5" stroke-dasharray=""/>
+<text x="80" y="220" font-size="13" text-anchor="end" fill="#26384a" font-weight="400">7</text>
+<circle cx="148.5" cy="448.3333333333333" r="20.91650066335189" fill="#64869c" fill-opacity=".52" stroke="#385e75" stroke-width="1.5" stroke-dasharray="4 3"/>
+<line x1="148.5" y1="448.3333333333333" x2="161.25" y2="433.8833333333333" stroke="#385e75" stroke-dasharray=""/>
+<text x="163.5" y="431.3333333333333" font-size="13" text-anchor="start" fill="#26384a" font-weight="400">Mélenchon (LFI)</text>
+<circle cx="174.5" cy="442.5" r="7.0710678118654755" fill="#64869c" fill-opacity=".52" stroke="#385e75" stroke-width="1.5" stroke-dasharray="4 3"/>
+<line x1="174.5" y1="442.5" x2="187.25" y2="459.5" stroke="#385e75" stroke-dasharray=""/>
+<text x="189.5" y="462.5" font-size="13" text-anchor="start" fill="#26384a" font-weight="400">Roussel (PCF)</text>
+<circle cx="239.5" cy="261.66666666666663" r="7.905694150420949" fill="#64869c" fill-opacity=".52" stroke="#385e75" stroke-width="1.5" stroke-dasharray="4 3"/>
+<line x1="239.5" y1="261.66666666666663" x2="229.3" y2="244.66666666666663" stroke="#385e75" stroke-dasharray=""/>
+<text x="227.5" y="241.66666666666663" font-size="13" text-anchor="end" fill="#26384a" font-weight="400">Tondelier (Les Écologistes)</text>
+<circle cx="311" cy="255.83333333333334" r="16.583123951776997" fill="#64869c" fill-opacity=".52" stroke="#385e75" stroke-width="1.5" stroke-dasharray="4 3"/>
+<line x1="311" y1="255.83333333333334" x2="323.75" y2="238.83333333333334" stroke="#385e75" stroke-dasharray=""/>
+<text x="326" y="235.83333333333334" font-size="13" text-anchor="start" fill="#26384a" font-weight="400">Glucksmann (PS)</text>
+<circle cx="493" cy="255.83333333333334" r="8.660254037844386" fill="#64869c" fill-opacity=".52" stroke="#385e75" stroke-width="1.5" stroke-dasharray="4 3"/>
+<line x1="493" y1="255.83333333333334" x2="478.55" y2="283.8833333333333" stroke="#385e75" stroke-dasharray=""/>
+<text x="476" y="288.83333333333337" font-size="13" text-anchor="end" fill="#26384a" font-weight="400">Attal (Renaissance)</text>
+<circle cx="532" cy="249.99999999999997" r="13.693063937629153" fill="#64869c" fill-opacity=".52" stroke="#385e75" stroke-width="1.5" stroke-dasharray="4 3"/>
+<line x1="532" y1="249.99999999999997" x2="545.6" y2="231.29999999999998" stroke="#385e75" stroke-dasharray=""/>
+<text x="548" y="227.99999999999997" font-size="13" text-anchor="start" fill="#26384a" font-weight="400">Philippe (Horizons)</text>
+<circle cx="597" cy="314.1666666666667" r="8.660254037844386" fill="#64869c" fill-opacity=".52" stroke="#385e75" stroke-width="1.5" stroke-dasharray="4 3"/>
+<line x1="597" y1="314.1666666666667" x2="609.75" y2="326.9166666666667" stroke="#385e75" stroke-dasharray=""/>
+<text x="612" y="329.1666666666667" font-size="13" text-anchor="start" fill="#26384a" font-weight="400">Retailleau (LR)</text>
+<circle cx="480" cy="495" r="27.156951228000537" fill="#64869c" fill-opacity=".52" stroke="#385e75" stroke-width="1.5" stroke-dasharray="4 3"/>
+<line x1="480" y1="495" x2="452.8" y2="479.7" stroke="#385e75" stroke-dasharray=""/>
+<text x="448" y="477" font-size="13" text-anchor="end" fill="#26384a" font-weight="400">Le Pen (RN)</text>
+<circle cx="629.5" cy="530" r="8.660254037844386" fill="#64869c" fill-opacity=".52" stroke="#385e75" stroke-width="1.5" stroke-dasharray="4 3"/>
+<line x1="629.5" y1="530" x2="618.45" y2="517.25" stroke="#385e75" stroke-dasharray=""/>
+<text x="616.5" y="515" font-size="13" text-anchor="end" fill="#26384a" font-weight="400">Zemmour (Reconquête)</text>
+<text x="415" y="612" font-size="14" text-anchor="middle" fill="#26384a" font-weight="400">Economy: more state involvement  →  less state involvement (0–10)</text>
+<text x="43" y="390" transform="rotate(-90 43 390)" text-anchor="middle" font-size="14" fill="#26384a">EU integration: opposition → support (1–7)</text>
+<text x="40" y="645" font-size="16" text-anchor="start" fill="#152b42" font-weight="700">No numerical party proxy available</text>
+<text x="40" y="671" font-size="14" text-anchor="start" fill="#26384a" font-weight="400">Lisnard 13.5% · de Villepin 2.5% · Dupont-Aignan 2% · Riner 1.5%</text>
+<text x="40" y="692" font-size="14" text-anchor="start" fill="#26384a" font-weight="400">Polony 1% · Arthaud 0.5% (no zero or midpoint imputation)</text>
+<text x="40" y="716" font-size="13" text-anchor="start" fill="#26384a" font-weight="400">Lisnard: economic liberalisation; EU reform with national sovereignty.</text>
+<text x="40" y="737" font-size="12" text-anchor="start" fill="#26384a" font-weight="400">Source: Nouvelle Énergie programme; qualitative only.</text>
+<line x1="790" y1="125" x2="790" y2="750" stroke="#d9e0e5" stroke-dasharray=""/>
+<text x="820" y="142" font-size="23" text-anchor="start" fill="#152b42" font-weight="700">02 / 2022 vote → current preference</text>
+<text x="820" y="167" font-size="14" text-anchor="start" fill="#26384a" font-weight="400">Row percentages, scenario A (n = 9,376); not joint flow volumes</text>
+<text transform="translate(951 289) rotate(-55)" font-size="12" fill="#26384a">Arthaud</text>
+<text transform="translate(999 289) rotate(-55)" font-size="12" fill="#26384a">Mélenchon</text>
+<text transform="translate(1047 289) rotate(-55)" font-size="12" fill="#26384a">Roussel</text>
+<text transform="translate(1095 289) rotate(-55)" font-size="12" fill="#26384a">Tondelier</text>
+<text transform="translate(1143 289) rotate(-55)" font-size="12" fill="#26384a">Glucksmann</text>
+<text transform="translate(1191 289) rotate(-55)" font-size="12" fill="#26384a">Polony</text>
+<text transform="translate(1239 289) rotate(-55)" font-size="12" fill="#26384a">Riner</text>
+<text transform="translate(1287 289) rotate(-55)" font-size="12" fill="#26384a">de Villepin</text>
+<text transform="translate(1335 289) rotate(-55)" font-size="12" fill="#26384a">Attal</text>
+<text transform="translate(1383 289) rotate(-55)" font-size="12" fill="#26384a">Philippe</text>
+<text transform="translate(1431 289) rotate(-55)" font-size="12" fill="#26384a">Retailleau</text>
+<text transform="translate(1479 289) rotate(-55)" font-size="12" fill="#26384a">Lisnard</text>
+<text transform="translate(1527 289) rotate(-55)" font-size="12" fill="#26384a">Dupont-Aignan</text>
+<text transform="translate(1575 289) rotate(-55)" font-size="12" fill="#26384a">Le Pen</text>
+<text transform="translate(1623 289) rotate(-55)" font-size="12" fill="#26384a">Zemmour</text>
+<text x="921" y="322" font-size="13" text-anchor="end" fill="#26384a" font-weight="400">Mélenchon</text>
+<rect x="930" y="298" width="46" height="35" fill="#f4f6f7" stroke="none"/>
+<text x="953" y="321" font-size="13" text-anchor="middle" fill="#26384a" font-weight="400">&lt;1</text>
+<rect x="978" y="298" width="46" height="35" fill="rgb(124,164,184)" stroke="none"/>
+<text x="1001" y="321" font-size="13" text-anchor="middle" fill="#fff" font-weight="700">57</text>
+<rect x="1026" y="298" width="46" height="35" fill="rgb(235,241,245)" stroke="none"/>
+<text x="1049" y="321" font-size="13" text-anchor="middle" fill="#26384a" font-weight="400">4</text>
+<rect x="1074" y="298" width="46" height="35" fill="rgb(235,241,245)" stroke="none"/>
+<text x="1097" y="321" font-size="13" text-anchor="middle" fill="#26384a" font-weight="400">4</text>
+<rect x="1122" y="298" width="46" height="35" fill="rgb(212,225,233)" stroke="none"/>
+<text x="1145" y="321" font-size="13" text-anchor="middle" fill="#26384a" font-weight="400">15</text>
+<rect x="1170" y="298" width="46" height="35" fill="rgb(239,244,248)" stroke="none"/>
+<text x="1193" y="321" font-size="13" text-anchor="middle" fill="#26384a" font-weight="400">2</text>
+<rect x="1218" y="298" width="46" height="35" fill="rgb(241,246,249)" stroke="none"/>
+<text x="1241" y="321" font-size="13" text-anchor="middle" fill="#26384a" font-weight="400">1</text>
+<rect x="1266" y="298" width="46" height="35" fill="rgb(237,243,247)" stroke="none"/>
+<text x="1289" y="321" font-size="13" text-anchor="middle" fill="#26384a" font-weight="400">3</text>
+<rect x="1314" y="298" width="46" height="35" fill="rgb(241,246,249)" stroke="none"/>
+<text x="1337" y="321" font-size="13" text-anchor="middle" fill="#26384a" font-weight="400">1</text>
+<rect x="1362" y="298" width="46" height="35" fill="rgb(241,246,249)" stroke="none"/>
+<text x="1385" y="321" font-size="13" text-anchor="middle" fill="#26384a" font-weight="400">1</text>
+<rect x="1410" y="298" width="46" height="35" fill="rgb(241,246,249)" stroke="none"/>
+<text x="1433" y="321" font-size="13" text-anchor="middle" fill="#26384a" font-weight="400">1</text>
+<rect x="1458" y="298" width="46" height="35" fill="rgb(237,243,247)" stroke="none"/>
+<text x="1481" y="321" font-size="13" text-anchor="middle" fill="#26384a" font-weight="400">3</text>
+<rect x="1506" y="298" width="46" height="35" fill="rgb(241,246,249)" stroke="none"/>
+<text x="1529" y="321" font-size="13" text-anchor="middle" fill="#26384a" font-weight="400">1</text>
+<rect x="1554" y="298" width="46" height="35" fill="rgb(230,238,243)" stroke="none"/>
+<text x="1577" y="321" font-size="13" text-anchor="middle" fill="#26384a" font-weight="400">6</text>
+<rect x="1602" y="298" width="46" height="35" fill="rgb(241,246,249)" stroke="none"/>
+<text x="1625" y="321" font-size="13" text-anchor="middle" fill="#26384a" font-weight="400">1</text>
+<text x="921" y="359" font-size="13" text-anchor="end" fill="#26384a" font-weight="400">Roussel</text>
+<rect x="930" y="335" width="46" height="35" fill="#f4f6f7" stroke="none"/>
+<text x="953" y="358" font-size="13" text-anchor="middle" fill="#26384a" font-weight="400">&lt;1</text>
+<rect x="978" y="335" width="46" height="35" fill="rgb(218,230,236)" stroke="none"/>
+<text x="1001" y="358" font-size="13" text-anchor="middle" fill="#26384a" font-weight="400">12</text>
+<rect x="1026" y="335" width="46" height="35" fill="rgb(163,192,206)" stroke="none"/>
+<text x="1049" y="358" font-size="13" text-anchor="middle" fill="#26384a" font-weight="700">38</text>
+<rect x="1074" y="335" width="46" height="35" fill="rgb(237,243,247)" stroke="none"/>
+<text x="1097" y="358" font-size="13" text-anchor="middle" fill="#26384a" font-weight="400">3</text>
+<rect x="1122" y="335" width="46" height="35" fill="rgb(201,218,227)" stroke="none"/>
+<text x="1145" y="358" font-size="13" text-anchor="middle" fill="#26384a" font-weight="400">20</text>
+<rect x="1170" y="335" width="46" height="35" fill="rgb(239,244,248)" stroke="none"/>
+<text x="1193" y="358" font-size="13" text-anchor="middle" fill="#26384a" font-weight="400">2</text>
+<rect x="1218" y="335" width="46" height="35" fill="rgb(241,246,249)" stroke="none"/>
+<text x="1241" y="358" font-size="13" text-anchor="middle" fill="#26384a" font-weight="400">1</text>
+<rect x="1266" y="335" width="46" height="35" fill="rgb(237,243,247)" stroke="none"/>
+<text x="1289" y="358" font-size="13" text-anchor="middle" fill="#26384a" font-weight="400">3</text>
+<rect x="1314" y="335" width="46" height="35" fill="rgb(239,244,248)" stroke="none"/>
+<text x="1337" y="358" font-size="13" text-anchor="middle" fill="#26384a" font-weight="400">2</text>
+<rect x="1362" y="335" width="46" height="35" fill="rgb(239,244,248)" stroke="none"/>
+<text x="1385" y="358" font-size="13" text-anchor="middle" fill="#26384a" font-weight="400">2</text>
+<rect x="1410" y="335" width="46" height="35" fill="rgb(241,246,249)" stroke="none"/>
+<text x="1433" y="358" font-size="13" text-anchor="middle" fill="#26384a" font-weight="400">1</text>
+<rect x="1458" y="335" width="46" height="35" fill="rgb(228,237,242)" stroke="none"/>
+<text x="1481" y="358" font-size="13" text-anchor="middle" fill="#26384a" font-weight="400">7</text>
+<rect x="1506" y="335" width="46" height="35" fill="rgb(239,244,248)" stroke="none"/>
+<text x="1529" y="358" font-size="13" text-anchor="middle" fill="#26384a" font-weight="400">2</text>
+<rect x="1554" y="335" width="46" height="35" fill="rgb(228,237,242)" stroke="none"/>
+<text x="1577" y="358" font-size="13" text-anchor="middle" fill="#26384a" font-weight="400">7</text>
+<rect x="1602" y="335" width="46" height="35" fill="#f4f6f7" stroke="none"/>
+<text x="1625" y="358" font-size="13" text-anchor="middle" fill="#26384a" font-weight="400">&lt;1</text>
+<text x="921" y="396" font-size="13" text-anchor="end" fill="#26384a" font-weight="400">Jadot</text>
+<rect x="930" y="372" width="46" height="35" fill="rgb(241,246,249)" stroke="none"/>
+<text x="953" y="395" font-size="13" text-anchor="middle" fill="#26384a" font-weight="400">1</text>
+<rect x="978" y="372" width="46" height="35" fill="rgb(214,227,234)" stroke="none"/>
+<text x="1001" y="395" font-size="13" text-anchor="middle" fill="#26384a" font-weight="400">14</text>
+<rect x="1026" y="372" width="46" height="35" fill="rgb(239,244,248)" stroke="none"/>
+<text x="1049" y="395" font-size="13" text-anchor="middle" fill="#26384a" font-weight="400">2</text>
+<rect x="1074" y="372" width="46" height="35" fill="rgb(195,214,223)" stroke="none"/>
+<text x="1097" y="395" font-size="13" text-anchor="middle" fill="#26384a" font-weight="400">23</text>
+<rect x="1122" y="372" width="46" height="35" fill="rgb(176,200,213)" stroke="none"/>
+<text x="1145" y="395" font-size="13" text-anchor="middle" fill="#26384a" font-weight="400">32</text>
+<rect x="1170" y="372" width="46" height="35" fill="rgb(239,244,248)" stroke="none"/>
+<text x="1193" y="395" font-size="13" text-anchor="middle" fill="#26384a" font-weight="400">2</text>
+<rect x="1218" y="372" width="46" height="35" fill="rgb(235,241,245)" stroke="none"/>
+<text x="1241" y="395" font-size="13" text-anchor="middle" fill="#26384a" font-weight="400">4</text>
+<rect x="1266" y="372" width="46" height="35" fill="rgb(239,244,248)" stroke="none"/>
+<text x="1289" y="395" font-size="13" text-anchor="middle" fill="#26384a" font-weight="400">2</text>
+<rect x="1314" y="372" width="46" height="35" fill="rgb(237,243,247)" stroke="none"/>
+<text x="1337" y="395" font-size="13" text-anchor="middle" fill="#26384a" font-weight="400">3</text>
+<rect x="1362" y="372" width="46" height="35" fill="rgb(230,238,243)" stroke="none"/>
+<text x="1385" y="395" font-size="13" text-anchor="middle" fill="#26384a" font-weight="400">6</text>
+<rect x="1410" y="372" width="46" height="35" fill="rgb(241,246,249)" stroke="none"/>
+<text x="1433" y="395" font-size="13" text-anchor="middle" fill="#26384a" font-weight="400">1</text>
+<rect x="1458" y="372" width="46" height="35" fill="rgb(230,238,243)" stroke="none"/>
+<text x="1481" y="395" font-size="13" text-anchor="middle" fill="#26384a" font-weight="400">6</text>
+<rect x="1506" y="372" width="46" height="35" fill="#f4f6f7" stroke="none"/>
+<text x="1529" y="395" font-size="13" text-anchor="middle" fill="#26384a" font-weight="400">&lt;1</text>
+<rect x="1554" y="372" width="46" height="35" fill="rgb(235,241,245)" stroke="none"/>
+<text x="1577" y="395" font-size="13" text-anchor="middle" fill="#26384a" font-weight="400">4</text>
+<rect x="1602" y="372" width="46" height="35" fill="#f4f6f7" stroke="none"/>
+<text x="1625" y="395" font-size="13" text-anchor="middle" fill="#26384a" font-weight="400">&lt;1</text>
+<text x="921" y="433" font-size="13" text-anchor="end" fill="#26384a" font-weight="400">Hidalgo</text>
+<rect x="930" y="409" width="46" height="35" fill="#f4f6f7" stroke="none"/>
+<text x="953" y="432" font-size="13" text-anchor="middle" fill="#26384a" font-weight="400">&lt;1</text>
+<rect x="978" y="409" width="46" height="35" fill="rgb(224,234,240)" stroke="none"/>
+<text x="1001" y="432" font-size="13" text-anchor="middle" fill="#26384a" font-weight="400">9</text>
+<rect x="1026" y="409" width="46" height="35" fill="rgb(241,246,249)" stroke="none"/>
+<text x="1049" y="432" font-size="13" text-anchor="middle" fill="#26384a" font-weight="400">1</text>
+<rect x="1074" y="409" width="46" height="35" fill="rgb(237,243,247)" stroke="none"/>
+<text x="1097" y="432" font-size="13" text-anchor="middle" fill="#26384a" font-weight="400">3</text>
+<rect x="1122" y="409" width="46" height="35" fill="rgb(103,150,172)" stroke="none"/>
+<text x="1145" y="432" font-size="13" text-anchor="middle" fill="#fff" font-weight="700">67</text>
+<rect x="1170" y="409" width="46" height="35" fill="rgb(237,243,247)" stroke="none"/>
+<text x="1193" y="432" font-size="13" text-anchor="middle" fill="#26384a" font-weight="400">3</text>
+<rect x="1218" y="409" width="46" height="35" fill="rgb(239,244,248)" stroke="none"/>
+<text x="1241" y="432" font-size="13" text-anchor="middle" fill="#26384a" font-weight="400">2</text>
+<rect x="1266" y="409" width="46" height="35" fill="rgb(230,238,243)" stroke="none"/>
+<text x="1289" y="432" font-size="13" text-anchor="middle" fill="#26384a" font-weight="400">6</text>
+<rect x="1314" y="409" width="46" height="35" fill="rgb(241,246,249)" stroke="none"/>
+<text x="1337" y="432" font-size="13" text-anchor="middle" fill="#26384a" font-weight="400">1</text>
+<rect x="1362" y="409" width="46" height="35" fill="rgb(239,244,248)" stroke="none"/>
+<text x="1385" y="432" font-size="13" text-anchor="middle" fill="#26384a" font-weight="400">2</text>
+<rect x="1410" y="409" width="46" height="35" fill="rgb(241,246,249)" stroke="none"/>
+<text x="1433" y="432" font-size="13" text-anchor="middle" fill="#26384a" font-weight="400">1</text>
+<rect x="1458" y="409" width="46" height="35" fill="#f4f6f7" stroke="none"/>
+<text x="1481" y="432" font-size="13" text-anchor="middle" fill="#26384a" font-weight="400">&lt;1</text>
+<rect x="1506" y="409" width="46" height="35" fill="rgb(241,246,249)" stroke="none"/>
+<text x="1529" y="432" font-size="13" text-anchor="middle" fill="#26384a" font-weight="400">1</text>
+<rect x="1554" y="409" width="46" height="35" fill="rgb(235,241,245)" stroke="none"/>
+<text x="1577" y="432" font-size="13" text-anchor="middle" fill="#26384a" font-weight="400">4</text>
+<rect x="1602" y="409" width="46" height="35" fill="#f4f6f7" stroke="none"/>
+<text x="1625" y="432" font-size="13" text-anchor="middle" fill="#26384a" font-weight="400">&lt;1</text>
+<text x="921" y="470" font-size="13" text-anchor="end" fill="#26384a" font-weight="400">Macron</text>
+<rect x="930" y="446" width="46" height="35" fill="#f4f6f7" stroke="none"/>
+<text x="953" y="469" font-size="13" text-anchor="middle" fill="#26384a" font-weight="400">&lt;1</text>
+<rect x="978" y="446" width="46" height="35" fill="rgb(235,241,245)" stroke="none"/>
+<text x="1001" y="469" font-size="13" text-anchor="middle" fill="#26384a" font-weight="400">4</text>
+<rect x="1026" y="446" width="46" height="35" fill="#f4f6f7" stroke="none"/>
+<text x="1049" y="469" font-size="13" text-anchor="middle" fill="#26384a" font-weight="400">&lt;1</text>
+<rect x="1074" y="446" width="46" height="35" fill="rgb(241,246,249)" stroke="none"/>
+<text x="1097" y="469" font-size="13" text-anchor="middle" fill="#26384a" font-weight="400">1</text>
+<rect x="1122" y="446" width="46" height="35" fill="rgb(207,222,230)" stroke="none"/>
+<text x="1145" y="469" font-size="13" text-anchor="middle" fill="#26384a" font-weight="400">17</text>
+<rect x="1170" y="446" width="46" height="35" fill="rgb(241,246,249)" stroke="none"/>
+<text x="1193" y="469" font-size="13" text-anchor="middle" fill="#26384a" font-weight="400">1</text>
+<rect x="1218" y="446" width="46" height="35" fill="rgb(239,244,248)" stroke="none"/>
+<text x="1241" y="469" font-size="13" text-anchor="middle" fill="#26384a" font-weight="400">2</text>
+<rect x="1266" y="446" width="46" height="35" fill="rgb(235,241,245)" stroke="none"/>
+<text x="1289" y="469" font-size="13" text-anchor="middle" fill="#26384a" font-weight="400">4</text>
+<rect x="1314" y="446" width="46" height="35" fill="rgb(224,234,240)" stroke="none"/>
+<text x="1337" y="469" font-size="13" text-anchor="middle" fill="#26384a" font-weight="400">9</text>
+<rect x="1362" y="446" width="46" height="35" fill="rgb(193,212,222)" stroke="none"/>
+<text x="1385" y="469" font-size="13" text-anchor="middle" fill="#26384a" font-weight="400">24</text>
+<rect x="1410" y="446" width="46" height="35" fill="rgb(233,240,244)" stroke="none"/>
+<text x="1433" y="469" font-size="13" text-anchor="middle" fill="#26384a" font-weight="400">5</text>
+<rect x="1458" y="446" width="46" height="35" fill="rgb(197,215,224)" stroke="none"/>
+<text x="1481" y="469" font-size="13" text-anchor="middle" fill="#26384a" font-weight="400">22</text>
+<rect x="1506" y="446" width="46" height="35" fill="#f4f6f7" stroke="none"/>
+<text x="1529" y="469" font-size="13" text-anchor="middle" fill="#26384a" font-weight="400">&lt;1</text>
+<rect x="1554" y="446" width="46" height="35" fill="rgb(222,232,238)" stroke="none"/>
+<text x="1577" y="469" font-size="13" text-anchor="middle" fill="#26384a" font-weight="400">10</text>
+<rect x="1602" y="446" width="46" height="35" fill="rgb(241,246,249)" stroke="none"/>
+<text x="1625" y="469" font-size="13" text-anchor="middle" fill="#26384a" font-weight="400">1</text>
+<text x="921" y="507" font-size="13" text-anchor="end" fill="#26384a" font-weight="400">Pécresse</text>
+<rect x="930" y="483" width="46" height="35" fill="#f4f6f7" stroke="none"/>
+<text x="953" y="506" font-size="13" text-anchor="middle" fill="#26384a" font-weight="400">&lt;1</text>
+<rect x="978" y="483" width="46" height="35" fill="rgb(241,246,249)" stroke="none"/>
+<text x="1001" y="506" font-size="13" text-anchor="middle" fill="#26384a" font-weight="400">1</text>
+<rect x="1026" y="483" width="46" height="35" fill="#f4f6f7" stroke="none"/>
+<text x="1049" y="506" font-size="13" text-anchor="middle" fill="#26384a" font-weight="400">&lt;1</text>
+<rect x="1074" y="483" width="46" height="35" fill="rgb(241,246,249)" stroke="none"/>
+<text x="1097" y="506" font-size="13" text-anchor="middle" fill="#26384a" font-weight="400">1</text>
+<rect x="1122" y="483" width="46" height="35" fill="rgb(237,243,247)" stroke="none"/>
+<text x="1145" y="506" font-size="13" text-anchor="middle" fill="#26384a" font-weight="400">3</text>
+<rect x="1170" y="483" width="46" height="35" fill="rgb(241,246,249)" stroke="none"/>
+<text x="1193" y="506" font-size="13" text-anchor="middle" fill="#26384a" font-weight="400">1</text>
+<rect x="1218" y="483" width="46" height="35" fill="rgb(241,246,249)" stroke="none"/>
+<text x="1241" y="506" font-size="13" text-anchor="middle" fill="#26384a" font-weight="400">1</text>
+<rect x="1266" y="483" width="46" height="35" fill="rgb(239,244,248)" stroke="none"/>
+<text x="1289" y="506" font-size="13" text-anchor="middle" fill="#26384a" font-weight="400">2</text>
+<rect x="1314" y="483" width="46" height="35" fill="rgb(241,246,249)" stroke="none"/>
+<text x="1337" y="506" font-size="13" text-anchor="middle" fill="#26384a" font-weight="400">1</text>
+<rect x="1362" y="483" width="46" height="35" fill="rgb(220,231,237)" stroke="none"/>
+<text x="1385" y="506" font-size="13" text-anchor="middle" fill="#26384a" font-weight="400">11</text>
+<rect x="1410" y="483" width="46" height="35" fill="rgb(203,219,228)" stroke="none"/>
+<text x="1433" y="506" font-size="13" text-anchor="middle" fill="#26384a" font-weight="400">19</text>
+<rect x="1458" y="483" width="46" height="35" fill="rgb(153,185,200)" stroke="none"/>
+<text x="1481" y="506" font-size="13" text-anchor="middle" fill="#26384a" font-weight="700">43</text>
+<rect x="1506" y="483" width="46" height="35" fill="rgb(239,244,248)" stroke="none"/>
+<text x="1529" y="506" font-size="13" text-anchor="middle" fill="#26384a" font-weight="400">2</text>
+<rect x="1554" y="483" width="46" height="35" fill="rgb(212,225,233)" stroke="none"/>
+<text x="1577" y="506" font-size="13" text-anchor="middle" fill="#26384a" font-weight="400">15</text>
+<rect x="1602" y="483" width="46" height="35" fill="#f4f6f7" stroke="none"/>
+<text x="1625" y="506" font-size="13" text-anchor="middle" fill="#26384a" font-weight="400">&lt;1</text>
+<text x="921" y="544" font-size="13" text-anchor="end" fill="#26384a" font-weight="400">Lassalle</text>
+<rect x="930" y="520" width="46" height="35" fill="#f4f6f7" stroke="none"/>
+<text x="953" y="543" font-size="13" text-anchor="middle" fill="#26384a" font-weight="400">&lt;1</text>
+<rect x="978" y="520" width="46" height="35" fill="rgb(235,241,245)" stroke="none"/>
+<text x="1001" y="543" font-size="13" text-anchor="middle" fill="#26384a" font-weight="400">4</text>
+<rect x="1026" y="520" width="46" height="35" fill="rgb(239,244,248)" stroke="none"/>
+<text x="1049" y="543" font-size="13" text-anchor="middle" fill="#26384a" font-weight="400">2</text>
+<rect x="1074" y="520" width="46" height="35" fill="#f4f6f7" stroke="none"/>
+<text x="1097" y="543" font-size="13" text-anchor="middle" fill="#26384a" font-weight="400">&lt;1</text>
+<rect x="1122" y="520" width="46" height="35" fill="rgb(224,234,240)" stroke="none"/>
+<text x="1145" y="543" font-size="13" text-anchor="middle" fill="#26384a" font-weight="400">9</text>
+<rect x="1170" y="520" width="46" height="35" fill="rgb(233,240,244)" stroke="none"/>
+<text x="1193" y="543" font-size="13" text-anchor="middle" fill="#26384a" font-weight="400">5</text>
+<rect x="1218" y="520" width="46" height="35" fill="rgb(226,235,241)" stroke="none"/>
+<text x="1241" y="543" font-size="13" text-anchor="middle" fill="#26384a" font-weight="400">8</text>
+<rect x="1266" y="520" width="46" height="35" fill="rgb(230,238,243)" stroke="none"/>
+<text x="1289" y="543" font-size="13" text-anchor="middle" fill="#26384a" font-weight="400">6</text>
+<rect x="1314" y="520" width="46" height="35" fill="rgb(241,246,249)" stroke="none"/>
+<text x="1337" y="543" font-size="13" text-anchor="middle" fill="#26384a" font-weight="400">1</text>
+<rect x="1362" y="520" width="46" height="35" fill="rgb(237,243,247)" stroke="none"/>
+<text x="1385" y="543" font-size="13" text-anchor="middle" fill="#26384a" font-weight="400">3</text>
+<rect x="1410" y="520" width="46" height="35" fill="rgb(237,243,247)" stroke="none"/>
+<text x="1433" y="543" font-size="13" text-anchor="middle" fill="#26384a" font-weight="400">3</text>
+<rect x="1458" y="520" width="46" height="35" fill="rgb(178,202,214)" stroke="none"/>
+<text x="1481" y="543" font-size="13" text-anchor="middle" fill="#26384a" font-weight="400">31</text>
+<rect x="1506" y="520" width="46" height="35" fill="rgb(237,243,247)" stroke="none"/>
+<text x="1529" y="543" font-size="13" text-anchor="middle" fill="#26384a" font-weight="400">3</text>
+<rect x="1554" y="520" width="46" height="35" fill="rgb(197,215,224)" stroke="none"/>
+<text x="1577" y="543" font-size="13" text-anchor="middle" fill="#26384a" font-weight="400">22</text>
+<rect x="1602" y="520" width="46" height="35" fill="rgb(237,243,247)" stroke="none"/>
+<text x="1625" y="543" font-size="13" text-anchor="middle" fill="#26384a" font-weight="400">3</text>
+<text x="921" y="581" font-size="13" text-anchor="end" fill="#26384a" font-weight="400">Dupont-Aignan</text>
+<rect x="930" y="557" width="46" height="35" fill="#f4f6f7" stroke="none"/>
+<text x="953" y="580" font-size="13" text-anchor="middle" fill="#26384a" font-weight="400">&lt;1</text>
+<rect x="978" y="557" width="46" height="35" fill="#f4f6f7" stroke="none"/>
+<text x="1001" y="580" font-size="13" text-anchor="middle" fill="#26384a" font-weight="400">&lt;1</text>
+<rect x="1026" y="557" width="46" height="35" fill="#f4f6f7" stroke="none"/>
+<text x="1049" y="580" font-size="13" text-anchor="middle" fill="#26384a" font-weight="400">&lt;1</text>
+<rect x="1074" y="557" width="46" height="35" fill="#f4f6f7" stroke="none"/>
+<text x="1097" y="580" font-size="13" text-anchor="middle" fill="#26384a" font-weight="400">&lt;1</text>
+<rect x="1122" y="557" width="46" height="35" fill="rgb(241,246,249)" stroke="none"/>
+<text x="1145" y="580" font-size="13" text-anchor="middle" fill="#26384a" font-weight="400">1</text>
+<rect x="1170" y="557" width="46" height="35" fill="rgb(239,244,248)" stroke="none"/>
+<text x="1193" y="580" font-size="13" text-anchor="middle" fill="#26384a" font-weight="400">2</text>
+<rect x="1218" y="557" width="46" height="35" fill="rgb(241,246,249)" stroke="none"/>
+<text x="1241" y="580" font-size="13" text-anchor="middle" fill="#26384a" font-weight="400">1</text>
+<rect x="1266" y="557" width="46" height="35" fill="rgb(237,243,247)" stroke="none"/>
+<text x="1289" y="580" font-size="13" text-anchor="middle" fill="#26384a" font-weight="400">3</text>
+<rect x="1314" y="557" width="46" height="35" fill="#f4f6f7" stroke="none"/>
+<text x="1337" y="580" font-size="13" text-anchor="middle" fill="#26384a" font-weight="400">&lt;1</text>
+<rect x="1362" y="557" width="46" height="35" fill="rgb(241,246,249)" stroke="none"/>
+<text x="1385" y="580" font-size="13" text-anchor="middle" fill="#26384a" font-weight="400">1</text>
+<rect x="1410" y="557" width="46" height="35" fill="rgb(235,241,245)" stroke="none"/>
+<text x="1433" y="580" font-size="13" text-anchor="middle" fill="#26384a" font-weight="400">4</text>
+<rect x="1458" y="557" width="46" height="35" fill="rgb(216,228,235)" stroke="none"/>
+<text x="1481" y="580" font-size="13" text-anchor="middle" fill="#26384a" font-weight="400">13</text>
+<rect x="1506" y="557" width="46" height="35" fill="rgb(145,179,195)" stroke="none"/>
+<text x="1529" y="580" font-size="13" text-anchor="middle" fill="#26384a" font-weight="700">47</text>
+<rect x="1554" y="557" width="46" height="35" fill="rgb(191,211,221)" stroke="none"/>
+<text x="1577" y="580" font-size="13" text-anchor="middle" fill="#26384a" font-weight="400">25</text>
+<rect x="1602" y="557" width="46" height="35" fill="rgb(237,243,247)" stroke="none"/>
+<text x="1625" y="580" font-size="13" text-anchor="middle" fill="#26384a" font-weight="400">3</text>
+<text x="921" y="618" font-size="13" text-anchor="end" fill="#26384a" font-weight="400">Le Pen</text>
+<rect x="930" y="594" width="46" height="35" fill="#f4f6f7" stroke="none"/>
+<text x="953" y="617" font-size="13" text-anchor="middle" fill="#26384a" font-weight="400">&lt;1</text>
+<rect x="978" y="594" width="46" height="35" fill="rgb(241,246,249)" stroke="none"/>
+<text x="1001" y="617" font-size="13" text-anchor="middle" fill="#26384a" font-weight="400">1</text>
+<rect x="1026" y="594" width="46" height="35" fill="#f4f6f7" stroke="none"/>
+<text x="1049" y="617" font-size="13" text-anchor="middle" fill="#26384a" font-weight="400">&lt;1</text>
+<rect x="1074" y="594" width="46" height="35" fill="#f4f6f7" stroke="none"/>
+<text x="1097" y="617" font-size="13" text-anchor="middle" fill="#26384a" font-weight="400">&lt;1</text>
+<rect x="1122" y="594" width="46" height="35" fill="rgb(241,246,249)" stroke="none"/>
+<text x="1145" y="617" font-size="13" text-anchor="middle" fill="#26384a" font-weight="400">1</text>
+<rect x="1170" y="594" width="46" height="35" fill="#f4f6f7" stroke="none"/>
+<text x="1193" y="617" font-size="13" text-anchor="middle" fill="#26384a" font-weight="400">&lt;1</text>
+<rect x="1218" y="594" width="46" height="35" fill="rgb(241,246,249)" stroke="none"/>
+<text x="1241" y="617" font-size="13" text-anchor="middle" fill="#26384a" font-weight="400">1</text>
+<rect x="1266" y="594" width="46" height="35" fill="#f4f6f7" stroke="none"/>
+<text x="1289" y="617" font-size="13" text-anchor="middle" fill="#26384a" font-weight="400">&lt;1</text>
+<rect x="1314" y="594" width="46" height="35" fill="#f4f6f7" stroke="none"/>
+<text x="1337" y="617" font-size="13" text-anchor="middle" fill="#26384a" font-weight="400">&lt;1</text>
+<rect x="1362" y="594" width="46" height="35" fill="rgb(241,246,249)" stroke="none"/>
+<text x="1385" y="617" font-size="13" text-anchor="middle" fill="#26384a" font-weight="400">1</text>
+<rect x="1410" y="594" width="46" height="35" fill="rgb(241,246,249)" stroke="none"/>
+<text x="1433" y="617" font-size="13" text-anchor="middle" fill="#26384a" font-weight="400">1</text>
+<rect x="1458" y="594" width="46" height="35" fill="rgb(228,237,242)" stroke="none"/>
+<text x="1481" y="617" font-size="13" text-anchor="middle" fill="#26384a" font-weight="400">7</text>
+<rect x="1506" y="594" width="46" height="35" fill="rgb(241,246,249)" stroke="none"/>
+<text x="1529" y="617" font-size="13" text-anchor="middle" fill="#26384a" font-weight="400">1</text>
+<rect x="1554" y="594" width="46" height="35" fill="rgb(63,122,150)" stroke="none"/>
+<text x="1577" y="617" font-size="13" text-anchor="middle" fill="#fff" font-weight="700">86</text>
+<rect x="1602" y="594" width="46" height="35" fill="rgb(241,246,249)" stroke="none"/>
+<text x="1625" y="617" font-size="13" text-anchor="middle" fill="#26384a" font-weight="400">1</text>
+<text x="921" y="655" font-size="13" text-anchor="end" fill="#26384a" font-weight="400">Zemmour</text>
+<rect x="930" y="631" width="46" height="35" fill="#f4f6f7" stroke="none"/>
+<text x="953" y="654" font-size="13" text-anchor="middle" fill="#26384a" font-weight="400">&lt;1</text>
+<rect x="978" y="631" width="46" height="35" fill="rgb(239,244,248)" stroke="none"/>
+<text x="1001" y="654" font-size="13" text-anchor="middle" fill="#26384a" font-weight="400">2</text>
+<rect x="1026" y="631" width="46" height="35" fill="#f4f6f7" stroke="none"/>
+<text x="1049" y="654" font-size="13" text-anchor="middle" fill="#26384a" font-weight="400">&lt;1</text>
+<rect x="1074" y="631" width="46" height="35" fill="#f4f6f7" stroke="none"/>
+<text x="1097" y="654" font-size="13" text-anchor="middle" fill="#26384a" font-weight="400">&lt;1</text>
+<rect x="1122" y="631" width="46" height="35" fill="rgb(241,246,249)" stroke="none"/>
+<text x="1145" y="654" font-size="13" text-anchor="middle" fill="#26384a" font-weight="400">1</text>
+<rect x="1170" y="631" width="46" height="35" fill="#f4f6f7" stroke="none"/>
+<text x="1193" y="654" font-size="13" text-anchor="middle" fill="#26384a" font-weight="400">&lt;1</text>
+<rect x="1218" y="631" width="46" height="35" fill="#f4f6f7" stroke="none"/>
+<text x="1241" y="654" font-size="13" text-anchor="middle" fill="#26384a" font-weight="400">&lt;1</text>
+<rect x="1266" y="631" width="46" height="35" fill="#f4f6f7" stroke="none"/>
+<text x="1289" y="654" font-size="13" text-anchor="middle" fill="#26384a" font-weight="400">&lt;1</text>
+<rect x="1314" y="631" width="46" height="35" fill="#f4f6f7" stroke="none"/>
+<text x="1337" y="654" font-size="13" text-anchor="middle" fill="#26384a" font-weight="400">&lt;1</text>
+<rect x="1362" y="631" width="46" height="35" fill="rgb(241,246,249)" stroke="none"/>
+<text x="1385" y="654" font-size="13" text-anchor="middle" fill="#26384a" font-weight="400">1</text>
+<rect x="1410" y="631" width="46" height="35" fill="rgb(237,243,247)" stroke="none"/>
+<text x="1433" y="654" font-size="13" text-anchor="middle" fill="#26384a" font-weight="400">3</text>
+<rect x="1458" y="631" width="46" height="35" fill="rgb(212,225,233)" stroke="none"/>
+<text x="1481" y="654" font-size="13" text-anchor="middle" fill="#26384a" font-weight="400">15</text>
+<rect x="1506" y="631" width="46" height="35" fill="rgb(235,241,245)" stroke="none"/>
+<text x="1529" y="654" font-size="13" text-anchor="middle" fill="#26384a" font-weight="400">4</text>
+<rect x="1554" y="631" width="46" height="35" fill="rgb(157,187,202)" stroke="none"/>
+<text x="1577" y="654" font-size="13" text-anchor="middle" fill="#26384a" font-weight="700">41</text>
+<rect x="1602" y="631" width="46" height="35" fill="rgb(174,199,212)" stroke="none"/>
+<text x="1625" y="654" font-size="13" text-anchor="middle" fill="#26384a" font-weight="400">33</text>
+<text x="820" y="690" font-size="13" text-anchor="start" fill="#26384a" font-weight="400">&lt;1 = published as below 1%; figures rounded as reported.</text>
+<text x="820" y="713" font-size="13" text-anchor="start" fill="#26384a" font-weight="400">Rows use recalled 2022 first-round vote, not September 2026 intention.</text>
+<text x="820" y="736" font-size="13" text-anchor="start" fill="#26384a" font-weight="400">No row weights → no valid proportional Sankey or column totals.</text>
+<line x1="40" y1="762" x2="1680" y2="762" stroke="#d9e0e5" stroke-dasharray=""/>
+<text x="40" y="799" font-size="23" text-anchor="start" fill="#152b42" font-weight="700">03 / September → December 2026: published named net transfers</text>
+<text x="40" y="825" font-size="14" text-anchor="start" fill="#26384a" font-weight="400">Percentage-point contributions, not gross individual migration; panel n = 9,916</text>
+<text x="269" y="879" font-size="14" text-anchor="middle" fill="#26384a" font-weight="400">Mélenchon</text>
+<text x="387" y="879" font-size="14" text-anchor="middle" fill="#26384a" font-weight="400">Glucksmann</text>
+<text x="505" y="879" font-size="14" text-anchor="middle" fill="#26384a" font-weight="400">de Villepin</text>
+<text x="623" y="879" font-size="14" text-anchor="middle" fill="#26384a" font-weight="400">Lisnard</text>
+<text x="741" y="879" font-size="14" text-anchor="middle" fill="#26384a" font-weight="400">Riner</text>
+<text x="200" y="915" font-size="15" text-anchor="end" fill="#26384a" font-weight="400">Mélenchon</text>
+<rect x="210" y="891" width="115" height="34" fill="url(#missing)" stroke="none"/>
+<text x="269" y="914" font-size="15" text-anchor="middle" fill="#26384a" font-weight="400">—</text>
+<rect x="328" y="891" width="115" height="34" fill="url(#missing)" stroke="none"/>
+<text x="387" y="914" font-size="15" text-anchor="middle" fill="#26384a" font-weight="400">—</text>
+<rect x="446" y="891" width="115" height="34" fill="rgb(213,231,238)" stroke="none"/>
+<text x="505" y="914" font-size="15" text-anchor="middle" fill="#26384a" font-weight="700">0.5</text>
+<rect x="564" y="891" width="115" height="34" fill="url(#missing)" stroke="none"/>
+<text x="623" y="914" font-size="15" text-anchor="middle" fill="#26384a" font-weight="400">—</text>
+<rect x="682" y="891" width="115" height="34" fill="url(#missing)" stroke="none"/>
+<text x="741" y="914" font-size="15" text-anchor="middle" fill="#26384a" font-weight="400">—</text>
+<text x="200" y="952" font-size="15" text-anchor="end" fill="#26384a" font-weight="400">Tondelier</text>
+<rect x="210" y="928" width="115" height="34" fill="rgb(195,217,229)" stroke="none"/>
+<text x="269" y="951" font-size="15" text-anchor="middle" fill="#26384a" font-weight="700">1</text>
+<rect x="328" y="928" width="115" height="34" fill="url(#missing)" stroke="none"/>
+<text x="387" y="951" font-size="15" text-anchor="middle" fill="#26384a" font-weight="400">—</text>
+<rect x="446" y="928" width="115" height="34" fill="url(#missing)" stroke="none"/>
+<text x="505" y="951" font-size="15" text-anchor="middle" fill="#26384a" font-weight="400">—</text>
+<rect x="564" y="928" width="115" height="34" fill="url(#missing)" stroke="none"/>
+<text x="623" y="951" font-size="15" text-anchor="middle" fill="#26384a" font-weight="400">—</text>
+<rect x="682" y="928" width="115" height="34" fill="url(#missing)" stroke="none"/>
+<text x="741" y="951" font-size="15" text-anchor="middle" fill="#26384a" font-weight="400">—</text>
+<text x="200" y="989" font-size="15" text-anchor="end" fill="#26384a" font-weight="400">Glucksmann</text>
+<rect x="210" y="965" width="115" height="34" fill="rgb(213,231,238)" stroke="none"/>
+<text x="269" y="988" font-size="15" text-anchor="middle" fill="#26384a" font-weight="700">0.5</text>
+<rect x="328" y="965" width="115" height="34" fill="url(#missing)" stroke="none"/>
+<text x="387" y="988" font-size="15" text-anchor="middle" fill="#26384a" font-weight="400">—</text>
+<rect x="446" y="965" width="115" height="34" fill="rgb(213,231,238)" stroke="none"/>
+<text x="505" y="988" font-size="15" text-anchor="middle" fill="#26384a" font-weight="700">0.5</text>
+<rect x="564" y="965" width="115" height="34" fill="rgb(213,231,238)" stroke="none"/>
+<text x="623" y="988" font-size="15" text-anchor="middle" fill="#26384a" font-weight="700">0.5</text>
+<rect x="682" y="965" width="115" height="34" fill="url(#missing)" stroke="none"/>
+<text x="741" y="988" font-size="15" text-anchor="middle" fill="#26384a" font-weight="400">—</text>
+<text x="200" y="1026" font-size="15" text-anchor="end" fill="#26384a" font-weight="400">Attal</text>
+<rect x="210" y="1002" width="115" height="34" fill="url(#missing)" stroke="none"/>
+<text x="269" y="1025" font-size="15" text-anchor="middle" fill="#26384a" font-weight="400">—</text>
+<rect x="328" y="1002" width="115" height="34" fill="rgb(213,231,238)" stroke="none"/>
+<text x="387" y="1025" font-size="15" text-anchor="middle" fill="#26384a" font-weight="700">0.5</text>
+<rect x="446" y="1002" width="115" height="34" fill="rgb(213,231,238)" stroke="none"/>
+<text x="505" y="1025" font-size="15" text-anchor="middle" fill="#26384a" font-weight="700">0.5</text>
+<rect x="564" y="1002" width="115" height="34" fill="rgb(195,217,229)" stroke="none"/>
+<text x="623" y="1025" font-size="15" text-anchor="middle" fill="#26384a" font-weight="700">1</text>
+<rect x="682" y="1002" width="115" height="34" fill="rgb(213,231,238)" stroke="none"/>
+<text x="741" y="1025" font-size="15" text-anchor="middle" fill="#26384a" font-weight="700">0.5</text>
+<text x="200" y="1063" font-size="15" text-anchor="end" fill="#26384a" font-weight="400">Philippe</text>
+<rect x="210" y="1039" width="115" height="34" fill="url(#missing)" stroke="none"/>
+<text x="269" y="1062" font-size="15" text-anchor="middle" fill="#26384a" font-weight="400">—</text>
+<rect x="328" y="1039" width="115" height="34" fill="rgb(213,231,238)" stroke="none"/>
+<text x="387" y="1062" font-size="15" text-anchor="middle" fill="#26384a" font-weight="700">0.5</text>
+<rect x="446" y="1039" width="115" height="34" fill="rgb(213,231,238)" stroke="none"/>
+<text x="505" y="1062" font-size="15" text-anchor="middle" fill="#26384a" font-weight="700">0.5</text>
+<rect x="564" y="1039" width="115" height="34" fill="rgb(125,163,193)" stroke="none"/>
+<text x="623" y="1062" font-size="15" text-anchor="middle" fill="#fff" font-weight="700">3</text>
+<rect x="682" y="1039" width="115" height="34" fill="rgb(213,231,238)" stroke="none"/>
+<text x="741" y="1062" font-size="15" text-anchor="middle" fill="#26384a" font-weight="700">0.5</text>
+<text x="200" y="1100" font-size="15" text-anchor="end" fill="#26384a" font-weight="400">Retailleau</text>
+<rect x="210" y="1076" width="115" height="34" fill="url(#missing)" stroke="none"/>
+<text x="269" y="1099" font-size="15" text-anchor="middle" fill="#26384a" font-weight="400">—</text>
+<rect x="328" y="1076" width="115" height="34" fill="url(#missing)" stroke="none"/>
+<text x="387" y="1099" font-size="15" text-anchor="middle" fill="#26384a" font-weight="400">—</text>
+<rect x="446" y="1076" width="115" height="34" fill="url(#missing)" stroke="none"/>
+<text x="505" y="1099" font-size="15" text-anchor="middle" fill="#26384a" font-weight="400">—</text>
+<rect x="564" y="1076" width="115" height="34" fill="rgb(108,150,184)" stroke="none"/>
+<text x="623" y="1099" font-size="15" text-anchor="middle" fill="#fff" font-weight="700">3.5</text>
+<rect x="682" y="1076" width="115" height="34" fill="url(#missing)" stroke="none"/>
+<text x="741" y="1099" font-size="15" text-anchor="middle" fill="#26384a" font-weight="400">—</text>
+<text x="200" y="1137" font-size="15" text-anchor="end" fill="#26384a" font-weight="400">Le Pen</text>
+<rect x="210" y="1113" width="115" height="34" fill="url(#missing)" stroke="none"/>
+<text x="269" y="1136" font-size="15" text-anchor="middle" fill="#26384a" font-weight="400">—</text>
+<rect x="328" y="1113" width="115" height="34" fill="url(#missing)" stroke="none"/>
+<text x="387" y="1136" font-size="15" text-anchor="middle" fill="#26384a" font-weight="400">—</text>
+<rect x="446" y="1113" width="115" height="34" fill="url(#missing)" stroke="none"/>
+<text x="505" y="1136" font-size="15" text-anchor="middle" fill="#26384a" font-weight="400">—</text>
+<rect x="564" y="1113" width="115" height="34" fill="rgb(143,177,202)" stroke="none"/>
+<text x="623" y="1136" font-size="15" text-anchor="middle" fill="#26384a" font-weight="700">2.5</text>
+<rect x="682" y="1113" width="115" height="34" fill="rgb(213,231,238)" stroke="none"/>
+<text x="741" y="1136" font-size="15" text-anchor="middle" fill="#26384a" font-weight="700">0.5</text>
+<text x="200" y="1174" font-size="15" text-anchor="end" fill="#26384a" font-weight="400">Zemmour</text>
+<rect x="210" y="1150" width="115" height="34" fill="url(#missing)" stroke="none"/>
+<text x="269" y="1173" font-size="15" text-anchor="middle" fill="#26384a" font-weight="400">—</text>
+<rect x="328" y="1150" width="115" height="34" fill="url(#missing)" stroke="none"/>
+<text x="387" y="1173" font-size="15" text-anchor="middle" fill="#26384a" font-weight="400">—</text>
+<rect x="446" y="1150" width="115" height="34" fill="url(#missing)" stroke="none"/>
+<text x="505" y="1173" font-size="15" text-anchor="middle" fill="#26384a" font-weight="400">—</text>
+<rect x="564" y="1150" width="115" height="34" fill="rgb(213,231,238)" stroke="none"/>
+<text x="623" y="1173" font-size="15" text-anchor="middle" fill="#26384a" font-weight="700">0.5</text>
+<rect x="682" y="1150" width="115" height="34" fill="url(#missing)" stroke="none"/>
+<text x="741" y="1173" font-size="15" text-anchor="middle" fill="#26384a" font-weight="400">—</text>
+<text x="870" y="868" font-size="18" text-anchor="start" fill="#152b42" font-weight="700">Differential mobilisation (pp)</text>
+<line x1="1370" y1="883" x2="1370" y2="1217" stroke="#8595a3" stroke-dasharray=""/>
+<text x="1095" y="909" font-size="14" text-anchor="end" fill="#26384a" font-weight="400">Le Pen</text>
+<rect x="1182.5" y="892" width="187.5" height="22" fill="#ad8585" stroke="none"/>
+<text x="1174.5" y="909" font-size="14" text-anchor="end" fill="#26384a" font-weight="400">-2.5</text>
+<text x="1095" y="944" font-size="14" text-anchor="end" fill="#26384a" font-weight="400">Mélenchon</text>
+<rect x="1370" y="927" width="37.5" height="22" fill="#6c9eac" stroke="none"/>
+<text x="1415.5" y="944" font-size="14" text-anchor="start" fill="#26384a" font-weight="400">+0.5</text>
+<text x="1095" y="979" font-size="14" text-anchor="end" fill="#26384a" font-weight="400">Lisnard</text>
+<rect x="1370" y="962" width="187.5" height="22" fill="#6c9eac" stroke="none"/>
+<text x="1565.5" y="979" font-size="14" text-anchor="start" fill="#26384a" font-weight="400">+2.5</text>
+<text x="1095" y="1014" font-size="14" text-anchor="end" fill="#26384a" font-weight="400">Glucksmann</text>
+<rect x="1370" y="997" width="2" height="22" fill="#6c9eac" stroke="none"/>
+<text x="1378" y="1014" font-size="14" text-anchor="start" fill="#26384a" font-weight="400">0</text>
+<text x="1095" y="1049" font-size="14" text-anchor="end" fill="#26384a" font-weight="400">Philippe</text>
+<rect x="1295" y="1032" width="75" height="22" fill="#ad8585" stroke="none"/>
+<text x="1287" y="1049" font-size="14" text-anchor="end" fill="#26384a" font-weight="400">-1</text>
+<text x="1095" y="1084" font-size="14" text-anchor="end" fill="#26384a" font-weight="400">Retailleau</text>
+<rect x="1332.5" y="1067" width="37.5" height="22" fill="#ad8585" stroke="none"/>
+<text x="1324.5" y="1084" font-size="14" text-anchor="end" fill="#26384a" font-weight="400">-0.5</text>
+<text x="1095" y="1119" font-size="14" text-anchor="end" fill="#26384a" font-weight="400">Attal</text>
+<rect x="1332.5" y="1102" width="37.5" height="22" fill="#ad8585" stroke="none"/>
+<text x="1324.5" y="1119" font-size="14" text-anchor="end" fill="#26384a" font-weight="400">-0.5</text>
+<text x="1095" y="1154" font-size="14" text-anchor="end" fill="#26384a" font-weight="400">de Villepin</text>
+<rect x="1370" y="1137" width="37.5" height="22" fill="#6c9eac" stroke="none"/>
+<text x="1415.5" y="1154" font-size="14" text-anchor="start" fill="#26384a" font-weight="400">+0.5</text>
+<text x="1095" y="1189" font-size="14" text-anchor="end" fill="#26384a" font-weight="400">Zemmour</text>
+<rect x="1332.5" y="1172" width="37.5" height="22" fill="#ad8585" stroke="none"/>
+<text x="1324.5" y="1189" font-size="14" text-anchor="end" fill="#26384a" font-weight="400">-0.5</text>
+<text x="40" y="1217" font-size="13" text-anchor="start" fill="#26384a" font-weight="400">Hatching = not published / not identified, never zero; no inferred reciprocal flows or diagonal.</text>
+<text x="40" y="1241" font-size="13" text-anchor="start" fill="#26384a" font-weight="400">The candidate list changed between waves. Named contributions may omit other flows and rounding.</text>
+<line x1="40" y1="1260" x2="1680" y2="1260" stroke="#d9e0e5" stroke-dasharray=""/>
+<text x="40" y="1285" font-size="13" text-anchor="start" fill="#26384a" font-weight="400">Sources: CHES 2024 via Polradar (rounded party means); Ipsos ENEF wave 4 pp. 31, 49–59; Nouvelle Énergie programme.</text>
+<text x="40" y="1308" font-size="12" text-anchor="start" fill="#26384a" font-weight="400">v0.2 | party-level estimates ≠ individual candidate measures | 8 December 2026</text>
+</svg>
