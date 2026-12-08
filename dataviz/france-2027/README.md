@@ -1,6 +1,6 @@
 # France 2027 — Electoral Landscape
 
-Version 0.2 · 2026-12-08 · descriptive research, not a forecast.
+Version 0.3 · 2026-12-08 · descriptive research, not a forecast.
 
 ![Electoral landscape](output/electoral-landscape.svg)
 
@@ -17,3 +17,7 @@ The first release visualises five scenario-specific vote-intention distributions
 ![Ideology and electoral transitions](output/ideology-transitions.svg)
 
 Run `node ideology-transitions.js`. See [methodology addendum](methodology-v02.md) and [data](data/ideology-transitions.json).
+
+## Interactive Electoral Observatory (v0.3)
+
+[Open/download the standalone HTML dashboard](dashboard.html). GitHub file preview does not execute JavaScript; download the file and open it locally, or serve this directory as a static site. No external dependencies or network calls. The previous SVGs remain as historical snapshots. See [dashboard methodology](methodology-v03.md) and [dashboard data](data/dashboard-v03.json).

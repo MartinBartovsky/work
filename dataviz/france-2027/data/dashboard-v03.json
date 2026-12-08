@@ -1,0 +1,1192 @@
+{
+  "poll": {
+    "source": "https://www.ipsos.com/sites/default/files/ct/news/documents/2026-12/enquete-electorale-francaise-2026-vague-4-rapport-complet-web.pdf",
+    "published": "2026-12-06",
+    "fieldwork": [
+      "2026-11-26",
+      "2026-12-03"
+    ],
+    "sample": 12490,
+    "scenario_a_base": 9376,
+    "scenarios": [
+      "A: Attal + Philippe + Retailleau + Lisnard",
+      "B: Philippe + Lisnard",
+      "C: Attal + Lisnard",
+      "D: Philippe + Retailleau",
+      "E: Attal + Retailleau"
+    ],
+    "candidates": [
+      [
+        "Arthaud",
+        [
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5
+        ],
+        0.5,
+        0.1
+      ],
+      [
+        "Mélenchon",
+        [
+          17.5,
+          17.5,
+          17.5,
+          17.5,
+          17.5
+        ],
+        15.5,
+        0.8
+      ],
+      [
+        "Roussel",
+        [
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        2.5,
+        0.3
+      ],
+      [
+        "Tondelier",
+        [
+          2.5,
+          3,
+          3,
+          3,
+          3
+        ],
+        4,
+        0.3
+      ],
+      [
+        "Glucksmann",
+        [
+          11,
+          12,
+          13,
+          13,
+          14
+        ],
+        11.5,
+        0.6
+      ],
+      [
+        "Polony",
+        [
+          1,
+          null,
+          null,
+          null,
+          null
+        ],
+        null,
+        0.2
+      ],
+      [
+        "Riner",
+        [
+          1.5,
+          2,
+          2,
+          2.5,
+          3
+        ],
+        null,
+        0.2
+      ],
+      [
+        "de Villepin",
+        [
+          2.5,
+          3,
+          3.5,
+          3.5,
+          4
+        ],
+        null,
+        0.3
+      ],
+      [
+        "Attal",
+        [
+          3,
+          null,
+          6,
+          null,
+          7.5
+        ],
+        6,
+        0.3
+      ],
+      [
+        "Philippe",
+        [
+          7.5,
+          9.5,
+          null,
+          12,
+          null
+        ],
+        14,
+        0.5
+      ],
+      [
+        "Retailleau",
+        [
+          3,
+          null,
+          null,
+          7,
+          9
+        ],
+        7,
+        0.3
+      ],
+      [
+        "Lisnard",
+        [
+          13.5,
+          15.5,
+          17,
+          null,
+          null
+        ],
+        null,
+        0.7
+      ],
+      [
+        "Dupont-Aignan",
+        [
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        2,
+        0.3
+      ],
+      [
+        "Le Pen",
+        [
+          29.5,
+          30,
+          30.5,
+          33.5,
+          34
+        ],
+        33,
+        0.9
+      ],
+      [
+        "Zemmour",
+        [
+          3,
+          3,
+          3,
+          3.5,
+          3.5
+        ],
+        4,
+        0.3
+      ]
+    ],
+    "profiles": [
+      [
+        "Mélenchon",
+        44,
+        5,
+        17,
+        23
+      ],
+      [
+        "Glucksmann",
+        3,
+        16,
+        5,
+        15
+      ],
+      [
+        "Philippe",
+        4,
+        11,
+        4,
+        10
+      ],
+      [
+        "Lisnard",
+        15,
+        19,
+        8,
+        15
+      ],
+      [
+        "Le Pen",
+        17,
+        24,
+        52,
+        16
+      ]
+    ],
+    "lisnard": [
+      [
+        "Retailleau",
+        3.5
+      ],
+      [
+        "Philippe",
+        3
+      ],
+      [
+        "Le Pen",
+        2.5
+      ],
+      [
+        "Attal",
+        1
+      ],
+      [
+        "Zemmour",
+        0.5
+      ],
+      [
+        "Glucksmann",
+        0.5
+      ],
+      [
+        "Mobilisation",
+        2.5
+      ]
+    ],
+    "stability": [
+      [
+        "Same candidate / certain",
+        49
+      ],
+      [
+        "Still uncertain",
+        15
+      ],
+      [
+        "Different candidate / certain",
+        25
+      ],
+      [
+        "Newly certain",
+        6
+      ],
+      [
+        "No longer certain",
+        5
+      ]
+    ]
+  },
+  "trans": {
+    "as_of": "2026-12-08",
+    "poll": {
+      "url": "https://www.ipsos.com/sites/default/files/ct/news/documents/2026-12/enquete-electorale-francaise-2026-vague-4-rapport-complet-web.pdf",
+      "scenario": "A",
+      "base": 9376,
+      "panel_base": 9916
+    },
+    "ches": {
+      "year": 2024,
+      "source": "https://www.chesdata.eu/ches-europe/",
+      "transcription": "https://polradar.fr/echiquier/",
+      "doi": "10.1016/j.electstud.2025.102981",
+      "columns": [
+        "candidate",
+        "party_proxy",
+        "lrecon",
+        "eu_position",
+        "galtan",
+        "poll_pct",
+        "status"
+      ],
+      "rows": [
+        [
+          "Mélenchon",
+          "LFI",
+          0.9,
+          3,
+          1.8,
+          17.5,
+          "party proxy"
+        ],
+        [
+          "Roussel",
+          "PCF",
+          1.3,
+          3.1,
+          3.5,
+          2,
+          "party proxy"
+        ],
+        [
+          "Tondelier",
+          "Les Écologistes",
+          2.3,
+          6.2,
+          1.7,
+          2.5,
+          "party proxy"
+        ],
+        [
+          "Glucksmann",
+          "PS",
+          3.4,
+          6.3,
+          2.7,
+          11,
+          "allied party proxy, not Place publique"
+        ],
+        [
+          "Attal",
+          "Renaissance",
+          6.2,
+          6.3,
+          4.1,
+          3,
+          "party proxy"
+        ],
+        [
+          "Philippe",
+          "Horizons",
+          6.8,
+          6.4,
+          5.3,
+          7.5,
+          "party proxy"
+        ],
+        [
+          "Retailleau",
+          "LR",
+          7.8,
+          5.3,
+          7.2,
+          3,
+          "party proxy"
+        ],
+        [
+          "Le Pen",
+          "RN",
+          6,
+          2.2,
+          8.4,
+          29.5,
+          "party proxy"
+        ],
+        [
+          "Zemmour",
+          "Reconquête",
+          8.3,
+          1.6,
+          9.1,
+          3,
+          "party proxy"
+        ],
+        [
+          "Lisnard",
+          "Nouvelle Énergie",
+          null,
+          null,
+          null,
+          13.5,
+          "no CHES coverage"
+        ],
+        [
+          "Arthaud",
+          "LO",
+          null,
+          null,
+          null,
+          0.5,
+          "no CHES coverage"
+        ],
+        [
+          "Polony",
+          null,
+          null,
+          null,
+          null,
+          1,
+          "no CHES coverage"
+        ],
+        [
+          "Riner",
+          null,
+          null,
+          null,
+          null,
+          1.5,
+          "no CHES coverage"
+        ],
+        [
+          "de Villepin",
+          null,
+          null,
+          null,
+          null,
+          2.5,
+          "no CHES coverage"
+        ],
+        [
+          "Dupont-Aignan",
+          "DLF",
+          null,
+          null,
+          null,
+          2,
+          "no CHES coverage"
+        ]
+      ]
+    },
+    "matrix2022": {
+      "page": 31,
+      "unit": "percent within recalled 2022 vote among scenario A certain voters with expressed intention",
+      "columns": [
+        "Arthaud",
+        "Mélenchon",
+        "Roussel",
+        "Tondelier",
+        "Glucksmann",
+        "Polony",
+        "Riner",
+        "de Villepin",
+        "Attal",
+        "Philippe",
+        "Retailleau",
+        "Lisnard",
+        "Dupont-Aignan",
+        "Le Pen",
+        "Zemmour"
+      ],
+      "rows": [
+        [
+          "Mélenchon",
+          [
+            "<1",
+            57,
+            4,
+            4,
+            15,
+            2,
+            1,
+            3,
+            1,
+            1,
+            1,
+            3,
+            1,
+            6,
+            1
+          ]
+        ],
+        [
+          "Roussel",
+          [
+            "<1",
+            12,
+            38,
+            3,
+            20,
+            2,
+            1,
+            3,
+            2,
+            2,
+            1,
+            7,
+            2,
+            7,
+            "<1"
+          ]
+        ],
+        [
+          "Jadot",
+          [
+            1,
+            14,
+            2,
+            23,
+            32,
+            2,
+            4,
+            2,
+            3,
+            6,
+            1,
+            6,
+            "<1",
+            4,
+            "<1"
+          ]
+        ],
+        [
+          "Hidalgo",
+          [
+            "<1",
+            9,
+            1,
+            3,
+            67,
+            3,
+            2,
+            6,
+            1,
+            2,
+            1,
+            "<1",
+            1,
+            4,
+            "<1"
+          ]
+        ],
+        [
+          "Macron",
+          [
+            "<1",
+            4,
+            "<1",
+            1,
+            17,
+            1,
+            2,
+            4,
+            9,
+            24,
+            5,
+            22,
+            "<1",
+            10,
+            1
+          ]
+        ],
+        [
+          "Pécresse",
+          [
+            "<1",
+            1,
+            "<1",
+            1,
+            3,
+            1,
+            1,
+            2,
+            1,
+            11,
+            19,
+            43,
+            2,
+            15,
+            "<1"
+          ]
+        ],
+        [
+          "Lassalle",
+          [
+            "<1",
+            4,
+            2,
+            "<1",
+            9,
+            5,
+            8,
+            6,
+            1,
+            3,
+            3,
+            31,
+            3,
+            22,
+            3
+          ]
+        ],
+        [
+          "Dupont-Aignan",
+          [
+            "<1",
+            "<1",
+            "<1",
+            "<1",
+            1,
+            2,
+            1,
+            3,
+            "<1",
+            1,
+            4,
+            13,
+            47,
+            25,
+            3
+          ]
+        ],
+        [
+          "Le Pen",
+          [
+            "<1",
+            1,
+            "<1",
+            "<1",
+            1,
+            "<1",
+            1,
+            "<1",
+            "<1",
+            1,
+            1,
+            7,
+            1,
+            86,
+            1
+          ]
+        ],
+        [
+          "Zemmour",
+          [
+            "<1",
+            2,
+            "<1",
+            "<1",
+            1,
+            "<1",
+            "<1",
+            "<1",
+            "<1",
+            1,
+            3,
+            15,
+            4,
+            41,
+            33
+          ]
+        ]
+      ]
+    },
+    "net2026": {
+      "pages": [
+        49,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59
+      ],
+      "unit": "published named net bilateral contribution in percentage points; not gross flows",
+      "edges": [
+        [
+          "Retailleau",
+          "Lisnard",
+          3.5,
+          53
+        ],
+        [
+          "Philippe",
+          "Lisnard",
+          3,
+          53
+        ],
+        [
+          "Le Pen",
+          "Lisnard",
+          2.5,
+          53
+        ],
+        [
+          "Attal",
+          "Lisnard",
+          1,
+          53
+        ],
+        [
+          "Zemmour",
+          "Lisnard",
+          0.5,
+          53
+        ],
+        [
+          "Glucksmann",
+          "Lisnard",
+          0.5,
+          53
+        ],
+        [
+          "Le Pen",
+          "Riner",
+          0.5,
+          51
+        ],
+        [
+          "Tondelier",
+          "Mélenchon",
+          1,
+          52
+        ],
+        [
+          "Glucksmann",
+          "Mélenchon",
+          0.5,
+          52
+        ],
+        [
+          "Mélenchon",
+          "de Villepin",
+          0.5,
+          58
+        ],
+        [
+          "Glucksmann",
+          "de Villepin",
+          0.5,
+          58
+        ],
+        [
+          "Attal",
+          "de Villepin",
+          0.5,
+          58
+        ],
+        [
+          "Philippe",
+          "de Villepin",
+          0.5,
+          58
+        ],
+        [
+          "Attal",
+          "Glucksmann",
+          0.5,
+          54
+        ],
+        [
+          "Philippe",
+          "Glucksmann",
+          0.5,
+          54
+        ],
+        [
+          "Philippe",
+          "Riner",
+          0.5,
+          55
+        ],
+        [
+          "Attal",
+          "Riner",
+          0.5,
+          57
+        ]
+      ],
+      "mobilisation": [
+        [
+          "Le Pen",
+          -2.5
+        ],
+        [
+          "Mélenchon",
+          0.5
+        ],
+        [
+          "Lisnard",
+          2.5
+        ],
+        [
+          "Glucksmann",
+          0
+        ],
+        [
+          "Philippe",
+          -1
+        ],
+        [
+          "Retailleau",
+          -0.5
+        ],
+        [
+          "Attal",
+          -0.5
+        ],
+        [
+          "de Villepin",
+          0.5
+        ],
+        [
+          "Zemmour",
+          -0.5
+        ]
+      ]
+    }
+  },
+  "positions": [
+    {
+      "name": "Mélenchon",
+      "id": 627,
+      "party": "FI",
+      "economy": 0.90909094,
+      "eu": 3,
+      "social": 1.8181819,
+      "type": "party proxy",
+      "note": "CHES party leadership proxy, not individual candidate"
+    },
+    {
+      "name": "Roussel",
+      "id": 601,
+      "party": "PCF",
+      "economy": 1.2727273,
+      "eu": 3.1111112,
+      "social": 3.5454545,
+      "type": "party proxy",
+      "note": "CHES party leadership proxy, not individual candidate"
+    },
+    {
+      "name": "Tondelier",
+      "id": 605,
+      "party": "LE/EELV",
+      "economy": 2.3,
+      "eu": 6.1999998,
+      "social": 1.7,
+      "type": "party proxy",
+      "note": "CHES party leadership proxy, not individual candidate"
+    },
+    {
+      "name": "Glucksmann",
+      "id": 602,
+      "party": "PS",
+      "economy": 3.3636363,
+      "eu": 6.2727275,
+      "social": 2.7272727,
+      "type": "party proxy",
+      "note": "PS allied-party proxy; not Place publique"
+    },
+    {
+      "name": "Attal",
+      "id": 626,
+      "party": "RE",
+      "economy": 6.181818,
+      "eu": 6.2727275,
+      "social": 4.090909,
+      "type": "party proxy",
+      "note": "CHES party leadership proxy, not individual candidate"
+    },
+    {
+      "name": "Philippe",
+      "id": 631,
+      "party": "Horizons",
+      "economy": 6.8000002,
+      "eu": 6.4444447,
+      "social": 5.3000002,
+      "type": "party proxy",
+      "note": "CHES party leadership proxy, not individual candidate"
+    },
+    {
+      "name": "Retailleau",
+      "id": 609,
+      "party": "LR",
+      "economy": 7.818182,
+      "eu": 5.2727275,
+      "social": 7.181818,
+      "type": "party proxy",
+      "note": "CHES party leadership proxy, not individual candidate"
+    },
+    {
+      "name": "Le Pen",
+      "id": 610,
+      "party": "RN",
+      "economy": 6,
+      "eu": 2.1818182,
+      "social": 8.363636,
+      "type": "party proxy",
+      "note": "CHES party leadership proxy, not individual candidate"
+    },
+    {
+      "name": "Zemmour",
+      "id": 630,
+      "party": "REC",
+      "economy": 8.333333,
+      "eu": 1.6363636,
+      "social": 9.1000004,
+      "type": "party proxy",
+      "note": "CHES party leadership proxy, not individual candidate"
+    },
+    {
+      "name": "Lisnard",
+      "party": "Nouvelle Énergie",
+      "type": "illustrative benchmark",
+      "note": "Equal-weight RE/Horizons/LR centroid, with min–max anchor range. Programme motivates comparison, not numerical calibration. Not a CHES measurement or individual estimate.",
+      "anchors": [
+        "LR",
+        "RE",
+        "Horizons"
+      ],
+      "bounds": {
+        "economy": [
+          6.181818,
+          7.818182
+        ],
+        "eu": [
+          5.2727275,
+          6.4444447
+        ],
+        "social": [
+          4.090909,
+          7.181818
+        ]
+      },
+      "economy": 6.9333333999999995,
+      "eu": 5.996633233333334,
+      "social": 5.524242399999999
+    }
+  ],
+  "parties": [
+    {
+      "id": 601,
+      "party": "PCF",
+      "economy": 1.2727273,
+      "eu": 3.1111112,
+      "social": 3.5454545
+    },
+    {
+      "id": 602,
+      "party": "PS",
+      "economy": 3.3636363,
+      "eu": 6.2727275,
+      "social": 2.7272727
+    },
+    {
+      "id": 605,
+      "party": "LE/EELV",
+      "economy": 2.3,
+      "eu": 6.1999998,
+      "social": 1.7
+    },
+    {
+      "id": 609,
+      "party": "LR",
+      "economy": 7.818182,
+      "eu": 5.2727275,
+      "social": 7.181818
+    },
+    {
+      "id": 610,
+      "party": "RN",
+      "economy": 6,
+      "eu": 2.1818182,
+      "social": 8.363636
+    },
+    {
+      "id": 613,
+      "party": "MoDem",
+      "economy": 5.6999998,
+      "eu": 6.818182,
+      "social": 4.5
+    },
+    {
+      "id": 626,
+      "party": "RE",
+      "economy": 6.181818,
+      "eu": 6.2727275,
+      "social": 4.090909
+    },
+    {
+      "id": 627,
+      "party": "FI",
+      "economy": 0.90909094,
+      "eu": 3,
+      "social": 1.8181819
+    },
+    {
+      "id": 630,
+      "party": "REC",
+      "economy": 8.333333,
+      "eu": 1.6363636,
+      "social": 9.1000004
+    },
+    {
+      "id": 631,
+      "party": "Horizons",
+      "economy": 6.8000002,
+      "eu": 6.4444447,
+      "social": 5.3000002
+    }
+  ],
+  "topics": {
+    "groups": [
+      "All",
+      "LFI",
+      "PCF",
+      "Les Écologistes",
+      "PS / Place publique",
+      "Renaissance",
+      "Horizons",
+      "LR",
+      "Nouvelle Énergie",
+      "RN",
+      "Reconquête"
+    ],
+    "rows": [
+      [
+        "Health system",
+        [
+          76,
+          86,
+          84,
+          80,
+          85,
+          70,
+          71,
+          73,
+          59,
+          73,
+          59
+        ]
+      ],
+      [
+        "Purchasing power",
+        [
+          71,
+          78,
+          80,
+          62,
+          72,
+          54,
+          54,
+          64,
+          65,
+          82,
+          58
+        ]
+      ],
+      [
+        "Reduce debt and deficits",
+        [
+          58,
+          30,
+          33,
+          45,
+          54,
+          74,
+          80,
+          76,
+          81,
+          67,
+          70
+        ]
+      ],
+      [
+        "Security",
+        [
+          52,
+          29,
+          30,
+          27,
+          31,
+          42,
+          44,
+          68,
+          73,
+          74,
+          86
+        ]
+      ],
+      [
+        "Reduce taxes",
+        [
+          39,
+          30,
+          26,
+          22,
+          26,
+          24,
+          22,
+          38,
+          54,
+          55,
+          60
+        ]
+      ],
+      [
+        "Reduce inequality",
+        [
+          39,
+          81,
+          73,
+          57,
+          57,
+          25,
+          23,
+          16,
+          15,
+          26,
+          11
+        ]
+      ],
+      [
+        "Environment",
+        [
+          37,
+          63,
+          51,
+          81,
+          50,
+          31,
+          28,
+          21,
+          26,
+          21,
+          11
+        ]
+      ],
+      [
+        "Immigration control",
+        [
+          47,
+          10,
+          13,
+          12,
+          16,
+          29,
+          37,
+          68,
+          66,
+          87,
+          95
+        ]
+      ],
+      [
+        "Increase defence budget",
+        [
+          17,
+          6,
+          7,
+          7,
+          14,
+          28,
+          33,
+          27,
+          24,
+          23,
+          21
+        ]
+      ]
+    ]
+  },
+  "provenance": {
+    "ipsos": "https://www.ipsos.com/sites/default/files/ct/news/documents/2026-12/enquete-electorale-francaise-2026-vague-4-rapport-complet-web.pdf",
+    "ches": "https://www.chesdata.eu/ches-europe/",
+    "mirror": "https://github.com/LudvigAnderson/CHES2024-visualization/blob/main/CHES_2024_final_v2.csv",
+    "lisnard": "https://www.unenouvelleenergie.fr/notre-programme/",
+    "checked": "2026-12-08",
+    "status": "Scenarios, demographic profiles and 2022 matrix checked against primary PDF extracted text; screenshot access failed. Net transfer table inherited v0.2; Lisnard verified against p.53; other edges not independently rechecked in v0.3."
+  }
+}
