@@ -1,0 +1,308 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1010" viewBox="0 0 1600 1010" font-family="DejaVu Sans, Arial, sans-serif"><title>France 2027 — Electoral landscape</title><desc>Five polling scenarios, demographic contrasts, Lisnard score decomposition and voter stability. Not a forecast.</desc><defs><pattern id="na" width="6" height="6" patternUnits="userSpaceOnUse"><rect width="6" height="6" fill="#f3f5f7"/><path d="M0 6L6 0" stroke="#d4dce4" stroke-width="1"/></pattern></defs>
+<rect x="0" y="0" width="1600" height="1010" fill="#ffffff" stroke="none" rx="0"/>
+<text x="45" y="52" font-size="40" fill="#152b42" text-anchor="start" font-weight="700">FRANCE 2027</text>
+<text x="45" y="88" font-size="22" fill="#283747" text-anchor="start" font-weight="400">Electoral landscape | ENEF wave 4 · 26 Nov – 3 Dec 2026</text>
+<text x="1550" y="52" font-size="20" fill="#152b42" text-anchor="end" font-weight="600">12,490 registered voters</text>
+<text x="1550" y="82" font-size="15" fill="#5b6774" text-anchor="end" font-weight="400">Scenario A: 9,376 certain, expressing a choice</text>
+<line x1="45" y1="110" x2="1555" y2="110" stroke="#d4dce4" stroke-width="1" />
+<text x="45" y="143" font-size="23" fill="#152b42" text-anchor="start" font-weight="700">01 / Candidate field and scenario sensitivity</text>
+<text x="45" y="170" font-size="14" fill="#5b6774" text-anchor="start" font-weight="400">Vote intention (%) · five different candidate lists · not five independent polls</text>
+<text x="248.5" y="195" font-size="15" fill="#33495d" text-anchor="middle" font-weight="700">A</text>
+<text x="315.5" y="195" font-size="15" fill="#33495d" text-anchor="middle" font-weight="700">B</text>
+<text x="382.5" y="195" font-size="15" fill="#33495d" text-anchor="middle" font-weight="700">C</text>
+<text x="449.5" y="195" font-size="15" fill="#33495d" text-anchor="middle" font-weight="700">D</text>
+<text x="516.5" y="195" font-size="15" fill="#33495d" text-anchor="middle" font-weight="700">E</text>
+<text x="590" y="195" font-size="15" fill="#33495d" text-anchor="middle" font-weight="700">Sept.</text>
+<text x="665" y="195" font-size="15" fill="#33495d" text-anchor="middle" font-weight="700">Δ A</text>
+<text x="45" y="230" font-size="15" fill="#283747" text-anchor="start" font-weight="400">Le Pen</text>
+<rect x="215" y="210" width="64" height="28" fill="rgb(106,144,185)" stroke="none" rx="3"/>
+<text x="247" y="230" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="600">29,5</text>
+<rect x="282" y="210" width="64" height="28" fill="rgb(104,142,184)" stroke="none" rx="3"/>
+<text x="314" y="230" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="600">30</text>
+<rect x="349" y="210" width="64" height="28" fill="rgb(102,140,183)" stroke="none" rx="3"/>
+<text x="381" y="230" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="600">30,5</text>
+<rect x="416" y="210" width="64" height="28" fill="rgb(88,130,176)" stroke="none" rx="3"/>
+<text x="448" y="230" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="600">33,5</text>
+<rect x="483" y="210" width="64" height="28" fill="rgb(86,128,175)" stroke="none" rx="3"/>
+<text x="515" y="230" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="600">34</text>
+<text x="590" y="230" font-size="14" fill="#5b6774" text-anchor="middle" font-weight="400">33</text>
+<text x="665" y="230" font-size="14" fill="#33495d" text-anchor="middle" font-weight="400">-3,5</text>
+<text x="45" y="261" font-size="15" fill="#283747" text-anchor="start" font-weight="400">Mélenchon</text>
+<rect x="215" y="241" width="64" height="28" fill="rgb(160,185,211)" stroke="none" rx="3"/>
+<text x="247" y="261" font-size="14" fill="#23384a" text-anchor="middle" font-weight="600">17,5</text>
+<rect x="282" y="241" width="64" height="28" fill="rgb(160,185,211)" stroke="none" rx="3"/>
+<text x="314" y="261" font-size="14" fill="#23384a" text-anchor="middle" font-weight="600">17,5</text>
+<rect x="349" y="241" width="64" height="28" fill="rgb(160,185,211)" stroke="none" rx="3"/>
+<text x="381" y="261" font-size="14" fill="#23384a" text-anchor="middle" font-weight="600">17,5</text>
+<rect x="416" y="241" width="64" height="28" fill="rgb(160,185,211)" stroke="none" rx="3"/>
+<text x="448" y="261" font-size="14" fill="#23384a" text-anchor="middle" font-weight="600">17,5</text>
+<rect x="483" y="241" width="64" height="28" fill="rgb(160,185,211)" stroke="none" rx="3"/>
+<text x="515" y="261" font-size="14" fill="#23384a" text-anchor="middle" font-weight="600">17,5</text>
+<text x="590" y="261" font-size="14" fill="#5b6774" text-anchor="middle" font-weight="400">15,5</text>
+<text x="665" y="261" font-size="14" fill="#33495d" text-anchor="middle" font-weight="400">+2</text>
+<text x="45" y="292" font-size="15" fill="#283747" text-anchor="start" font-weight="400">Lisnard</text>
+<rect x="215" y="272" width="64" height="28" fill="rgb(178,199,220)" stroke="none" rx="3"/>
+<text x="247" y="292" font-size="14" fill="#23384a" text-anchor="middle" font-weight="600">13,5</text>
+<rect x="282" y="272" width="64" height="28" fill="rgb(169,192,216)" stroke="none" rx="3"/>
+<text x="314" y="292" font-size="14" fill="#23384a" text-anchor="middle" font-weight="600">15,5</text>
+<rect x="349" y="272" width="64" height="28" fill="rgb(163,187,213)" stroke="none" rx="3"/>
+<text x="381" y="292" font-size="14" fill="#23384a" text-anchor="middle" font-weight="600">17</text>
+<rect x="416" y="272" width="64" height="28" fill="url(#na)" stroke="none" rx="3"/>
+<text x="448" y="292" font-size="14" fill="#23384a" text-anchor="middle" font-weight="600">—</text>
+<rect x="483" y="272" width="64" height="28" fill="url(#na)" stroke="none" rx="3"/>
+<text x="515" y="292" font-size="14" fill="#23384a" text-anchor="middle" font-weight="600">—</text>
+<text x="590" y="292" font-size="14" fill="#5b6774" text-anchor="middle" font-weight="400">—</text>
+<text x="665" y="292" font-size="14" fill="#33495d" text-anchor="middle" font-weight="400">—</text>
+<text x="45" y="323" font-size="15" fill="#283747" text-anchor="start" font-weight="400">Glucksmann</text>
+<rect x="215" y="303" width="64" height="28" fill="rgb(190,208,226)" stroke="none" rx="3"/>
+<text x="247" y="323" font-size="14" fill="#23384a" text-anchor="middle" font-weight="600">11</text>
+<rect x="282" y="303" width="64" height="28" fill="rgb(185,204,224)" stroke="none" rx="3"/>
+<text x="314" y="323" font-size="14" fill="#23384a" text-anchor="middle" font-weight="600">12</text>
+<rect x="349" y="303" width="64" height="28" fill="rgb(181,201,221)" stroke="none" rx="3"/>
+<text x="381" y="323" font-size="14" fill="#23384a" text-anchor="middle" font-weight="600">13</text>
+<rect x="416" y="303" width="64" height="28" fill="rgb(181,201,221)" stroke="none" rx="3"/>
+<text x="448" y="323" font-size="14" fill="#23384a" text-anchor="middle" font-weight="600">13</text>
+<rect x="483" y="303" width="64" height="28" fill="rgb(176,197,219)" stroke="none" rx="3"/>
+<text x="515" y="323" font-size="14" fill="#23384a" text-anchor="middle" font-weight="600">14</text>
+<text x="590" y="323" font-size="14" fill="#5b6774" text-anchor="middle" font-weight="400">11,5</text>
+<text x="665" y="323" font-size="14" fill="#33495d" text-anchor="middle" font-weight="400">-0,5</text>
+<text x="45" y="354" font-size="15" fill="#283747" text-anchor="start" font-weight="400">Philippe</text>
+<rect x="215" y="334" width="64" height="28" fill="rgb(205,220,233)" stroke="none" rx="3"/>
+<text x="247" y="354" font-size="14" fill="#23384a" text-anchor="middle" font-weight="600">7,5</text>
+<rect x="282" y="334" width="64" height="28" fill="rgb(196,213,229)" stroke="none" rx="3"/>
+<text x="314" y="354" font-size="14" fill="#23384a" text-anchor="middle" font-weight="600">9,5</text>
+<rect x="349" y="334" width="64" height="28" fill="url(#na)" stroke="none" rx="3"/>
+<text x="381" y="354" font-size="14" fill="#23384a" text-anchor="middle" font-weight="600">—</text>
+<rect x="416" y="334" width="64" height="28" fill="rgb(185,204,224)" stroke="none" rx="3"/>
+<text x="448" y="354" font-size="14" fill="#23384a" text-anchor="middle" font-weight="600">12</text>
+<rect x="483" y="334" width="64" height="28" fill="url(#na)" stroke="none" rx="3"/>
+<text x="515" y="354" font-size="14" fill="#23384a" text-anchor="middle" font-weight="600">—</text>
+<text x="590" y="354" font-size="14" fill="#5b6774" text-anchor="middle" font-weight="400">14</text>
+<text x="665" y="354" font-size="14" fill="#33495d" text-anchor="middle" font-weight="400">-6,5</text>
+<text x="45" y="385" font-size="15" fill="#283747" text-anchor="start" font-weight="400">Attal</text>
+<rect x="215" y="365" width="64" height="28" fill="rgb(226,236,243)" stroke="none" rx="3"/>
+<text x="247" y="385" font-size="14" fill="#23384a" text-anchor="middle" font-weight="600">3</text>
+<rect x="282" y="365" width="64" height="28" fill="url(#na)" stroke="none" rx="3"/>
+<text x="314" y="385" font-size="14" fill="#23384a" text-anchor="middle" font-weight="600">—</text>
+<rect x="349" y="365" width="64" height="28" fill="rgb(212,225,237)" stroke="none" rx="3"/>
+<text x="381" y="385" font-size="14" fill="#23384a" text-anchor="middle" font-weight="600">6</text>
+<rect x="416" y="365" width="64" height="28" fill="url(#na)" stroke="none" rx="3"/>
+<text x="448" y="385" font-size="14" fill="#23384a" text-anchor="middle" font-weight="600">—</text>
+<rect x="483" y="365" width="64" height="28" fill="rgb(205,220,233)" stroke="none" rx="3"/>
+<text x="515" y="385" font-size="14" fill="#23384a" text-anchor="middle" font-weight="600">7,5</text>
+<text x="590" y="385" font-size="14" fill="#5b6774" text-anchor="middle" font-weight="400">6</text>
+<text x="665" y="385" font-size="14" fill="#33495d" text-anchor="middle" font-weight="400">-3</text>
+<text x="45" y="416" font-size="15" fill="#283747" text-anchor="start" font-weight="400">Retailleau</text>
+<rect x="215" y="396" width="64" height="28" fill="rgb(226,236,243)" stroke="none" rx="3"/>
+<text x="247" y="416" font-size="14" fill="#23384a" text-anchor="middle" font-weight="600">3</text>
+<rect x="282" y="396" width="64" height="28" fill="url(#na)" stroke="none" rx="3"/>
+<text x="314" y="416" font-size="14" fill="#23384a" text-anchor="middle" font-weight="600">—</text>
+<rect x="349" y="396" width="64" height="28" fill="url(#na)" stroke="none" rx="3"/>
+<text x="381" y="416" font-size="14" fill="#23384a" text-anchor="middle" font-weight="600">—</text>
+<rect x="416" y="396" width="64" height="28" fill="rgb(208,222,235)" stroke="none" rx="3"/>
+<text x="448" y="416" font-size="14" fill="#23384a" text-anchor="middle" font-weight="600">7</text>
+<rect x="483" y="396" width="64" height="28" fill="rgb(199,215,230)" stroke="none" rx="3"/>
+<text x="515" y="416" font-size="14" fill="#23384a" text-anchor="middle" font-weight="600">9</text>
+<text x="590" y="416" font-size="14" fill="#5b6774" text-anchor="middle" font-weight="400">7</text>
+<text x="665" y="416" font-size="14" fill="#33495d" text-anchor="middle" font-weight="400">-4</text>
+<text x="45" y="447" font-size="15" fill="#283747" text-anchor="start" font-weight="400">Zemmour</text>
+<rect x="215" y="427" width="64" height="28" fill="rgb(226,236,243)" stroke="none" rx="3"/>
+<text x="247" y="447" font-size="14" fill="#23384a" text-anchor="middle" font-weight="600">3</text>
+<rect x="282" y="427" width="64" height="28" fill="rgb(226,236,243)" stroke="none" rx="3"/>
+<text x="314" y="447" font-size="14" fill="#23384a" text-anchor="middle" font-weight="600">3</text>
+<rect x="349" y="427" width="64" height="28" fill="rgb(226,236,243)" stroke="none" rx="3"/>
+<text x="381" y="447" font-size="14" fill="#23384a" text-anchor="middle" font-weight="600">3</text>
+<rect x="416" y="427" width="64" height="28" fill="rgb(223,234,242)" stroke="none" rx="3"/>
+<text x="448" y="447" font-size="14" fill="#23384a" text-anchor="middle" font-weight="600">3,5</text>
+<rect x="483" y="427" width="64" height="28" fill="rgb(223,234,242)" stroke="none" rx="3"/>
+<text x="515" y="447" font-size="14" fill="#23384a" text-anchor="middle" font-weight="600">3,5</text>
+<text x="590" y="447" font-size="14" fill="#5b6774" text-anchor="middle" font-weight="400">4</text>
+<text x="665" y="447" font-size="14" fill="#33495d" text-anchor="middle" font-weight="400">-1</text>
+<text x="45" y="478" font-size="15" fill="#283747" text-anchor="start" font-weight="400">de Villepin</text>
+<rect x="215" y="458" width="64" height="28" fill="rgb(228,237,244)" stroke="none" rx="3"/>
+<text x="247" y="478" font-size="14" fill="#23384a" text-anchor="middle" font-weight="600">2,5</text>
+<rect x="282" y="458" width="64" height="28" fill="rgb(226,236,243)" stroke="none" rx="3"/>
+<text x="314" y="478" font-size="14" fill="#23384a" text-anchor="middle" font-weight="600">3</text>
+<rect x="349" y="458" width="64" height="28" fill="rgb(223,234,242)" stroke="none" rx="3"/>
+<text x="381" y="478" font-size="14" fill="#23384a" text-anchor="middle" font-weight="600">3,5</text>
+<rect x="416" y="458" width="64" height="28" fill="rgb(223,234,242)" stroke="none" rx="3"/>
+<text x="448" y="478" font-size="14" fill="#23384a" text-anchor="middle" font-weight="600">3,5</text>
+<rect x="483" y="458" width="64" height="28" fill="rgb(221,232,241)" stroke="none" rx="3"/>
+<text x="515" y="478" font-size="14" fill="#23384a" text-anchor="middle" font-weight="600">4</text>
+<text x="590" y="478" font-size="14" fill="#5b6774" text-anchor="middle" font-weight="400">—</text>
+<text x="665" y="478" font-size="14" fill="#33495d" text-anchor="middle" font-weight="400">—</text>
+<text x="45" y="509" font-size="15" fill="#283747" text-anchor="start" font-weight="400">Tondelier</text>
+<rect x="215" y="489" width="64" height="28" fill="rgb(228,237,244)" stroke="none" rx="3"/>
+<text x="247" y="509" font-size="14" fill="#23384a" text-anchor="middle" font-weight="600">2,5</text>
+<rect x="282" y="489" width="64" height="28" fill="rgb(226,236,243)" stroke="none" rx="3"/>
+<text x="314" y="509" font-size="14" fill="#23384a" text-anchor="middle" font-weight="600">3</text>
+<rect x="349" y="489" width="64" height="28" fill="rgb(226,236,243)" stroke="none" rx="3"/>
+<text x="381" y="509" font-size="14" fill="#23384a" text-anchor="middle" font-weight="600">3</text>
+<rect x="416" y="489" width="64" height="28" fill="rgb(226,236,243)" stroke="none" rx="3"/>
+<text x="448" y="509" font-size="14" fill="#23384a" text-anchor="middle" font-weight="600">3</text>
+<rect x="483" y="489" width="64" height="28" fill="rgb(226,236,243)" stroke="none" rx="3"/>
+<text x="515" y="509" font-size="14" fill="#23384a" text-anchor="middle" font-weight="600">3</text>
+<text x="590" y="509" font-size="14" fill="#5b6774" text-anchor="middle" font-weight="400">4</text>
+<text x="665" y="509" font-size="14" fill="#33495d" text-anchor="middle" font-weight="400">-1,5</text>
+<text x="45" y="540" font-size="15" fill="#283747" text-anchor="start" font-weight="400">Dupont-Aignan</text>
+<rect x="215" y="520" width="64" height="28" fill="rgb(230,239,246)" stroke="none" rx="3"/>
+<text x="247" y="540" font-size="14" fill="#23384a" text-anchor="middle" font-weight="600">2</text>
+<rect x="282" y="520" width="64" height="28" fill="rgb(230,239,246)" stroke="none" rx="3"/>
+<text x="314" y="540" font-size="14" fill="#23384a" text-anchor="middle" font-weight="600">2</text>
+<rect x="349" y="520" width="64" height="28" fill="rgb(230,239,246)" stroke="none" rx="3"/>
+<text x="381" y="540" font-size="14" fill="#23384a" text-anchor="middle" font-weight="600">2</text>
+<rect x="416" y="520" width="64" height="28" fill="rgb(230,239,246)" stroke="none" rx="3"/>
+<text x="448" y="540" font-size="14" fill="#23384a" text-anchor="middle" font-weight="600">2</text>
+<rect x="483" y="520" width="64" height="28" fill="rgb(230,239,246)" stroke="none" rx="3"/>
+<text x="515" y="540" font-size="14" fill="#23384a" text-anchor="middle" font-weight="600">2</text>
+<text x="590" y="540" font-size="14" fill="#5b6774" text-anchor="middle" font-weight="400">2</text>
+<text x="665" y="540" font-size="14" fill="#33495d" text-anchor="middle" font-weight="400">0</text>
+<text x="45" y="571" font-size="15" fill="#283747" text-anchor="start" font-weight="400">Roussel</text>
+<rect x="215" y="551" width="64" height="28" fill="rgb(230,239,246)" stroke="none" rx="3"/>
+<text x="247" y="571" font-size="14" fill="#23384a" text-anchor="middle" font-weight="600">2</text>
+<rect x="282" y="551" width="64" height="28" fill="rgb(230,239,246)" stroke="none" rx="3"/>
+<text x="314" y="571" font-size="14" fill="#23384a" text-anchor="middle" font-weight="600">2</text>
+<rect x="349" y="551" width="64" height="28" fill="rgb(230,239,246)" stroke="none" rx="3"/>
+<text x="381" y="571" font-size="14" fill="#23384a" text-anchor="middle" font-weight="600">2</text>
+<rect x="416" y="551" width="64" height="28" fill="rgb(230,239,246)" stroke="none" rx="3"/>
+<text x="448" y="571" font-size="14" fill="#23384a" text-anchor="middle" font-weight="600">2</text>
+<rect x="483" y="551" width="64" height="28" fill="rgb(230,239,246)" stroke="none" rx="3"/>
+<text x="515" y="571" font-size="14" fill="#23384a" text-anchor="middle" font-weight="600">2</text>
+<text x="590" y="571" font-size="14" fill="#5b6774" text-anchor="middle" font-weight="400">2,5</text>
+<text x="665" y="571" font-size="14" fill="#33495d" text-anchor="middle" font-weight="400">-0,5</text>
+<text x="45" y="602" font-size="15" fill="#283747" text-anchor="start" font-weight="400">Riner</text>
+<rect x="215" y="582" width="64" height="28" fill="rgb(232,241,247)" stroke="none" rx="3"/>
+<text x="247" y="602" font-size="14" fill="#23384a" text-anchor="middle" font-weight="600">1,5</text>
+<rect x="282" y="582" width="64" height="28" fill="rgb(230,239,246)" stroke="none" rx="3"/>
+<text x="314" y="602" font-size="14" fill="#23384a" text-anchor="middle" font-weight="600">2</text>
+<rect x="349" y="582" width="64" height="28" fill="rgb(230,239,246)" stroke="none" rx="3"/>
+<text x="381" y="602" font-size="14" fill="#23384a" text-anchor="middle" font-weight="600">2</text>
+<rect x="416" y="582" width="64" height="28" fill="rgb(228,237,244)" stroke="none" rx="3"/>
+<text x="448" y="602" font-size="14" fill="#23384a" text-anchor="middle" font-weight="600">2,5</text>
+<rect x="483" y="582" width="64" height="28" fill="rgb(226,236,243)" stroke="none" rx="3"/>
+<text x="515" y="602" font-size="14" fill="#23384a" text-anchor="middle" font-weight="600">3</text>
+<text x="590" y="602" font-size="14" fill="#5b6774" text-anchor="middle" font-weight="400">—</text>
+<text x="665" y="602" font-size="14" fill="#33495d" text-anchor="middle" font-weight="400">—</text>
+<text x="45" y="633" font-size="15" fill="#283747" text-anchor="start" font-weight="400">Polony</text>
+<rect x="215" y="613" width="64" height="28" fill="rgb(235,243,248)" stroke="none" rx="3"/>
+<text x="247" y="633" font-size="14" fill="#23384a" text-anchor="middle" font-weight="600">1</text>
+<rect x="282" y="613" width="64" height="28" fill="url(#na)" stroke="none" rx="3"/>
+<text x="314" y="633" font-size="14" fill="#23384a" text-anchor="middle" font-weight="600">—</text>
+<rect x="349" y="613" width="64" height="28" fill="url(#na)" stroke="none" rx="3"/>
+<text x="381" y="633" font-size="14" fill="#23384a" text-anchor="middle" font-weight="600">—</text>
+<rect x="416" y="613" width="64" height="28" fill="url(#na)" stroke="none" rx="3"/>
+<text x="448" y="633" font-size="14" fill="#23384a" text-anchor="middle" font-weight="600">—</text>
+<rect x="483" y="613" width="64" height="28" fill="url(#na)" stroke="none" rx="3"/>
+<text x="515" y="633" font-size="14" fill="#23384a" text-anchor="middle" font-weight="600">—</text>
+<text x="590" y="633" font-size="14" fill="#5b6774" text-anchor="middle" font-weight="400">—</text>
+<text x="665" y="633" font-size="14" fill="#33495d" text-anchor="middle" font-weight="400">—</text>
+<text x="45" y="664" font-size="15" fill="#283747" text-anchor="start" font-weight="400">Arthaud</text>
+<rect x="215" y="644" width="64" height="28" fill="rgb(237,244,249)" stroke="none" rx="3"/>
+<text x="247" y="664" font-size="14" fill="#23384a" text-anchor="middle" font-weight="600">0,5</text>
+<rect x="282" y="644" width="64" height="28" fill="rgb(237,244,249)" stroke="none" rx="3"/>
+<text x="314" y="664" font-size="14" fill="#23384a" text-anchor="middle" font-weight="600">0,5</text>
+<rect x="349" y="644" width="64" height="28" fill="rgb(237,244,249)" stroke="none" rx="3"/>
+<text x="381" y="664" font-size="14" fill="#23384a" text-anchor="middle" font-weight="600">0,5</text>
+<rect x="416" y="644" width="64" height="28" fill="rgb(237,244,249)" stroke="none" rx="3"/>
+<text x="448" y="664" font-size="14" fill="#23384a" text-anchor="middle" font-weight="600">0,5</text>
+<rect x="483" y="644" width="64" height="28" fill="rgb(237,244,249)" stroke="none" rx="3"/>
+<text x="515" y="664" font-size="14" fill="#23384a" text-anchor="middle" font-weight="600">0,5</text>
+<text x="590" y="664" font-size="14" fill="#5b6774" text-anchor="middle" font-weight="400">0,5</text>
+<text x="665" y="664" font-size="14" fill="#33495d" text-anchor="middle" font-weight="400">0</text>
+<text x="45" y="695" font-size="13" fill="#5b6774" text-anchor="start" font-weight="400">A: all four · B: Philippe/Lisnard · C: Attal/Lisnard</text>
+<text x="45" y="717" font-size="13" fill="#5b6774" text-anchor="start" font-weight="400">D: Philippe/Retailleau · E: Attal/Retailleau</text>
+<text x="45" y="739" font-size="13" fill="#5b6774" text-anchor="start" font-weight="400">Hatching = not tested; September lists differ; Δ in percentage points.</text>
+<line x1="735" y1="130" x2="735" y2="750" stroke="#d4dce4" stroke-width="1" />
+<text x="765" y="143" font-size="23" fill="#152b42" text-anchor="start" font-weight="700">02 / Where support differs by group</text>
+<text x="765" y="170" font-size="14" fill="#5b6774" text-anchor="start" font-weight="400">Scenario A · five candidates at or above 5% · bubble area = vote intention</text>
+<line x1="820" y1="215" x2="820" y2="665" stroke="#e4e9ed" stroke-width="1" />
+<text x="820" y="686" font-size="12" fill="#5b6774" text-anchor="middle" font-weight="400">-20</text>
+<line x1="925.3846153846154" y1="215" x2="925.3846153846154" y2="665" stroke="#e4e9ed" stroke-width="1" />
+<text x="925.3846153846154" y="686" font-size="12" fill="#5b6774" text-anchor="middle" font-weight="400">-10</text>
+<line x1="1030.7692307692307" y1="215" x2="1030.7692307692307" y2="665" stroke="#8593a0" stroke-width="1.5" stroke-dasharray="5 5"/>
+<text x="1030.7692307692307" y="686" font-size="12" fill="#5b6774" text-anchor="middle" font-weight="400">0</text>
+<line x1="1136.1538461538462" y1="215" x2="1136.1538461538462" y2="665" stroke="#e4e9ed" stroke-width="1" />
+<text x="1136.1538461538462" y="686" font-size="12" fill="#5b6774" text-anchor="middle" font-weight="400">10</text>
+<line x1="1241.5384615384614" y1="215" x2="1241.5384615384614" y2="665" stroke="#e4e9ed" stroke-width="1" />
+<text x="1241.5384615384614" y="686" font-size="12" fill="#5b6774" text-anchor="middle" font-weight="400">20</text>
+<line x1="1346.923076923077" y1="215" x2="1346.923076923077" y2="665" stroke="#e4e9ed" stroke-width="1" />
+<text x="1346.923076923077" y="686" font-size="12" fill="#5b6774" text-anchor="middle" font-weight="400">30</text>
+<line x1="1452.3076923076924" y1="215" x2="1452.3076923076924" y2="665" stroke="#e4e9ed" stroke-width="1" />
+<text x="1452.3076923076924" y="686" font-size="12" fill="#5b6774" text-anchor="middle" font-weight="400">40</text>
+<line x1="820" y1="624.090909090909" x2="1505" y2="624.090909090909" stroke="#e4e9ed" stroke-width="1" />
+<text x="810" y="628.090909090909" font-size="12" fill="#5b6774" text-anchor="end" font-weight="400">-10</text>
+<line x1="820" y1="542.2727272727273" x2="1505" y2="542.2727272727273" stroke="#8593a0" stroke-width="1.5" stroke-dasharray="5 5"/>
+<text x="810" y="546.2727272727273" font-size="12" fill="#5b6774" text-anchor="end" font-weight="400">0</text>
+<line x1="820" y1="460.45454545454544" x2="1505" y2="460.45454545454544" stroke="#e4e9ed" stroke-width="1" />
+<text x="810" y="464.45454545454544" font-size="12" fill="#5b6774" text-anchor="end" font-weight="400">10</text>
+<line x1="820" y1="378.6363636363636" x2="1505" y2="378.6363636363636" stroke="#e4e9ed" stroke-width="1" />
+<text x="810" y="382.6363636363636" font-size="12" fill="#5b6774" text-anchor="end" font-weight="400">20</text>
+<line x1="820" y1="296.8181818181818" x2="1505" y2="296.8181818181818" stroke="#e4e9ed" stroke-width="1" />
+<text x="810" y="300.8181818181818" font-size="12" fill="#5b6774" text-anchor="end" font-weight="400">30</text>
+<line x1="820" y1="215" x2="1505" y2="215" stroke="#e4e9ed" stroke-width="1" />
+<text x="810" y="219" font-size="12" fill="#5b6774" text-anchor="end" font-weight="400">40</text>
+<circle cx="1441.7692307692307" cy="591.3636363636363" r="17.988190570482622" fill="#ad4248" fill-opacity=".72" stroke="#ad4248" stroke-width="1.5"/>
+<line x1="1441.7692307692307" y1="591.3636363636363" x2="1417.7692307692307" y2="567.3636363636363" stroke="#ad4248" stroke-width="1" />
+<text x="1409.7692307692307" y="559.3636363636363" font-size="15" fill="#ad4248" text-anchor="end" font-weight="700">Mélenchon 17,5%</text>
+<circle cx="893.7692307692307" cy="624.090909090909" r="14.261486598528219" fill="#be688b" fill-opacity=".72" stroke="#be688b" stroke-width="1.5"/>
+<line x1="893.7692307692307" y1="624.090909090909" x2="875.7692307692307" y2="597.090909090909" stroke="#be688b" stroke-width="1" />
+<text x="869.7692307692307" y="588.090909090909" font-size="15" fill="#be688b" text-anchor="end" font-weight="700">Glucksmann 11%</text>
+<circle cx="957" cy="591.3636363636363" r="11.77603498636107" fill="#a68b4f" fill-opacity=".72" stroke="#a68b4f" stroke-width="1.5"/>
+<line x1="957" y1="591.3636363636363" x2="930.75" y2="552.3636363636363" stroke="#a68b4f" stroke-width="1" />
+<text x="922" y="539.3636363636363" font-size="15" fill="#a68b4f" text-anchor="end" font-weight="700">Philippe 7,5%</text>
+<circle cx="988.6153846153846" cy="599.5454545454545" r="15.799208840951499" fill="#34809e" fill-opacity=".72" stroke="#34809e" stroke-width="1.5"/>
+<line x1="988.6153846153846" y1="599.5454545454545" x2="1018.6153846153846" y2="587.5454545454545" stroke="#34809e" stroke-width="1" />
+<text x="1028.6153846153848" y="583.5454545454545" font-size="15" fill="#34809e" text-anchor="start" font-weight="700">Lisnard 13,5%</text>
+<circle cx="957" cy="247.72727272727272" r="23.354978056080462" fill="#525d94" fill-opacity=".72" stroke="#525d94" stroke-width="1.5"/>
+<line x1="957" y1="247.72727272727272" x2="983.25" y2="248.47727272727272" stroke="#525d94" stroke-width="1" />
+<text x="992" y="248.72727272727272" font-size="15" fill="#525d94" text-anchor="start" font-weight="700">Le Pen 29,5%</text>
+<text x="1162" y="709" font-size="15" fill="#33495d" text-anchor="middle" font-weight="400">18–24 minus 70+ vote intention (pp) →</text>
+<text transform="translate(775 445) rotate(-90)" text-anchor="middle" font-size="15" fill="#33495d">Manual workers minus cadres (pp) →</text>
+<text x="765" y="739" font-size="13" fill="#5b6774" text-anchor="start" font-weight="400">Group-level contrasts, not candidate ideology or composition of supporters.</text>
+<line x1="45" y1="765" x2="1555" y2="765" stroke="#d4dce4" stroke-width="1" />
+<text x="45" y="797" font-size="21" fill="#152b42" text-anchor="start" font-weight="700">03 / Lisnard: source of 13.5 percentage points</text>
+<text x="820" y="797" font-size="21" fill="#152b42" text-anchor="start" font-weight="700">04 / Stability between waves</text>
+<rect x="45" y="815" width="181.48148148148147" height="32" fill="#6b8295" stroke="#ffffff" rx="0"/>
+<rect x="226.48148148148147" y="815" width="155.55555555555554" height="32" fill="#8399a8" stroke="#ffffff" rx="0"/>
+<rect x="382.037037037037" y="815" width="129.62962962962962" height="32" fill="#9aafbc" stroke="#ffffff" rx="0"/>
+<rect x="511.66666666666663" y="815" width="51.85185185185185" height="32" fill="#b1c0c9" stroke="#ffffff" rx="0"/>
+<rect x="563.5185185185185" y="815" width="25.925925925925924" height="32" fill="#c2cdd5" stroke="#ffffff" rx="0"/>
+<rect x="589.4444444444445" y="815" width="25.925925925925924" height="32" fill="#d0dbe2" stroke="#ffffff" rx="0"/>
+<rect x="615.3703703703703" y="815" width="129.62962962962962" height="32" fill="#34809e" stroke="#ffffff" rx="0"/>
+<rect x="45" y="856" width="10" height="10" fill="#6b8295" stroke="none" rx="0"/>
+<text x="61" y="867" font-size="13" fill="#283747" text-anchor="start" font-weight="400">Retailleau: 3,5</text>
+<rect x="222" y="856" width="10" height="10" fill="#8399a8" stroke="none" rx="0"/>
+<text x="238" y="867" font-size="13" fill="#283747" text-anchor="start" font-weight="400">Philippe: 3</text>
+<rect x="399" y="856" width="10" height="10" fill="#9aafbc" stroke="none" rx="0"/>
+<text x="415" y="867" font-size="13" fill="#283747" text-anchor="start" font-weight="400">Le Pen: 2,5</text>
+<rect x="576" y="856" width="10" height="10" fill="#b1c0c9" stroke="none" rx="0"/>
+<text x="592" y="867" font-size="13" fill="#283747" text-anchor="start" font-weight="400">Attal: 1</text>
+<rect x="45" y="880" width="10" height="10" fill="#c2cdd5" stroke="none" rx="0"/>
+<text x="61" y="891" font-size="13" fill="#283747" text-anchor="start" font-weight="400">Zemmour: 0,5</text>
+<rect x="222" y="880" width="10" height="10" fill="#d0dbe2" stroke="none" rx="0"/>
+<text x="238" y="891" font-size="13" fill="#283747" text-anchor="start" font-weight="400">Glucksmann: 0,5</text>
+<rect x="399" y="880" width="10" height="10" fill="#34809e" stroke="none" rx="0"/>
+<text x="415" y="891" font-size="13" fill="#283747" text-anchor="start" font-weight="400">Mobilisation: 2,5</text>
+<text x="45" y="928" font-size="13" fill="#5b6774" text-anchor="start" font-weight="400">September: not tested. Transfers 11 pp + mobilisation 2.5 pp.</text>
+<rect x="820" y="815" width="357.7" height="32" fill="#536f87" stroke="#fff" rx="0"/>
+<text x="998.85" y="837" font-size="15" fill="#fff" text-anchor="middle" font-weight="700">49%</text>
+<rect x="820" y="856" width="10" height="10" fill="#536f87" stroke="none" rx="0"/>
+<text x="836" y="867" font-size="13" fill="#283747" text-anchor="start" font-weight="400">Same candidate / certain: 49%</text>
+<rect x="1177.7" y="815" width="109.5" height="32" fill="#b5c5d0" stroke="#fff" rx="0"/>
+<text x="1232.45" y="837" font-size="15" fill="#26394a" text-anchor="middle" font-weight="700">15%</text>
+<rect x="1180" y="856" width="10" height="10" fill="#b5c5d0" stroke="none" rx="0"/>
+<text x="1196" y="867" font-size="13" fill="#283747" text-anchor="start" font-weight="400">Still uncertain: 15%</text>
+<rect x="1287.2" y="815" width="182.5" height="32" fill="#c39b67" stroke="#fff" rx="0"/>
+<text x="1378.4499999999998" y="837" font-size="15" fill="#26394a" text-anchor="middle" font-weight="700">25%</text>
+<rect x="820" y="880" width="10" height="10" fill="#c39b67" stroke="none" rx="0"/>
+<text x="836" y="891" font-size="13" fill="#283747" text-anchor="start" font-weight="400">Different candidate / certain: 25%</text>
+<rect x="1469.6999999999998" y="815" width="43.8" height="32" fill="#8ca49b" stroke="#fff" rx="0"/>
+<rect x="1180" y="880" width="10" height="10" fill="#8ca49b" stroke="none" rx="0"/>
+<text x="1196" y="891" font-size="13" fill="#283747" text-anchor="start" font-weight="400">Newly certain: 6%</text>
+<rect x="1513.5" y="815" width="36.5" height="32" fill="#a9a0ab" stroke="#fff" rx="0"/>
+<rect x="820" y="904" width="10" height="10" fill="#a9a0ab" stroke="none" rx="0"/>
+<text x="836" y="915" font-size="13" fill="#283747" text-anchor="start" font-weight="400">No longer certain: 5%</text>
+<line x1="45" y1="950" x2="1555" y2="950" stroke="#d4dce4" stroke-width="1" />
+<text x="45" y="974" font-size="13" fill="#5b6774" text-anchor="start" font-weight="400">Source: Ipsos bva / CESI / CEVIPOF / FJJ / Le Monde / Institut Montaigne · ENEF 2026 wave 4, pp. 27–30, 50, 53.</text>
+<text x="45" y="993" font-size="12" fill="#5b6774" text-anchor="start" font-weight="400">Descriptive survey results · no election forecast · v0.1 · 8 Dec 2026</text>
+</svg>
