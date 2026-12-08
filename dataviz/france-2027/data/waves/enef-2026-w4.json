@@ -1,0 +1,303 @@
+{
+  "id": "enef-2026-w4",
+  "layer": "enef",
+  "revision": 1,
+  "fieldwork_start": "2026-11-26",
+  "fieldwork_end": "2026-12-03",
+  "published_at": "2026-12-06",
+  "recorded_at": "2026-12-08",
+  "sample": 12490,
+  "registered": 12490,
+  "source_url": "https://www.ipsos.com/sites/default/files/ct/news/documents/2026-12/enquete-electorale-francaise-2026-vague-4-rapport-complet-web.pdf",
+  "source_page": 27,
+  "denominator": "Registered voters certain to vote and expressing a first-round vote intention",
+  "scenarios": [
+    {
+      "id": "A",
+      "label": "A: Attal + Philippe + Retailleau + Lisnard",
+      "base": 9376,
+      "results": [
+        {
+          "candidate": "Arthaud",
+          "pct": 0.5
+        },
+        {
+          "candidate": "Mélenchon",
+          "pct": 17.5
+        },
+        {
+          "candidate": "Roussel",
+          "pct": 2
+        },
+        {
+          "candidate": "Tondelier",
+          "pct": 2.5
+        },
+        {
+          "candidate": "Glucksmann",
+          "pct": 11
+        },
+        {
+          "candidate": "Polony",
+          "pct": 1
+        },
+        {
+          "candidate": "Riner",
+          "pct": 1.5
+        },
+        {
+          "candidate": "de Villepin",
+          "pct": 2.5
+        },
+        {
+          "candidate": "Attal",
+          "pct": 3
+        },
+        {
+          "candidate": "Philippe",
+          "pct": 7.5
+        },
+        {
+          "candidate": "Retailleau",
+          "pct": 3
+        },
+        {
+          "candidate": "Lisnard",
+          "pct": 13.5
+        },
+        {
+          "candidate": "Dupont-Aignan",
+          "pct": 2
+        },
+        {
+          "candidate": "Le Pen",
+          "pct": 29.5
+        },
+        {
+          "candidate": "Zemmour",
+          "pct": 3
+        }
+      ]
+    },
+    {
+      "id": "B",
+      "label": "B: Philippe + Lisnard",
+      "base": 9265,
+      "results": [
+        {
+          "candidate": "Arthaud",
+          "pct": 0.5
+        },
+        {
+          "candidate": "Mélenchon",
+          "pct": 17.5
+        },
+        {
+          "candidate": "Roussel",
+          "pct": 2
+        },
+        {
+          "candidate": "Tondelier",
+          "pct": 3
+        },
+        {
+          "candidate": "Glucksmann",
+          "pct": 12
+        },
+        {
+          "candidate": "Riner",
+          "pct": 2
+        },
+        {
+          "candidate": "de Villepin",
+          "pct": 3
+        },
+        {
+          "candidate": "Philippe",
+          "pct": 9.5
+        },
+        {
+          "candidate": "Lisnard",
+          "pct": 15.5
+        },
+        {
+          "candidate": "Dupont-Aignan",
+          "pct": 2
+        },
+        {
+          "candidate": "Le Pen",
+          "pct": 30
+        },
+        {
+          "candidate": "Zemmour",
+          "pct": 3
+        }
+      ]
+    },
+    {
+      "id": "C",
+      "label": "C: Attal + Lisnard",
+      "base": 9247,
+      "results": [
+        {
+          "candidate": "Arthaud",
+          "pct": 0.5
+        },
+        {
+          "candidate": "Mélenchon",
+          "pct": 17.5
+        },
+        {
+          "candidate": "Roussel",
+          "pct": 2
+        },
+        {
+          "candidate": "Tondelier",
+          "pct": 3
+        },
+        {
+          "candidate": "Glucksmann",
+          "pct": 13
+        },
+        {
+          "candidate": "Riner",
+          "pct": 2
+        },
+        {
+          "candidate": "de Villepin",
+          "pct": 3.5
+        },
+        {
+          "candidate": "Attal",
+          "pct": 6
+        },
+        {
+          "candidate": "Lisnard",
+          "pct": 17
+        },
+        {
+          "candidate": "Dupont-Aignan",
+          "pct": 2
+        },
+        {
+          "candidate": "Le Pen",
+          "pct": 30.5
+        },
+        {
+          "candidate": "Zemmour",
+          "pct": 3
+        }
+      ]
+    },
+    {
+      "id": "D",
+      "label": "D: Philippe + Retailleau",
+      "base": 9165,
+      "results": [
+        {
+          "candidate": "Arthaud",
+          "pct": 0.5
+        },
+        {
+          "candidate": "Mélenchon",
+          "pct": 17.5
+        },
+        {
+          "candidate": "Roussel",
+          "pct": 2
+        },
+        {
+          "candidate": "Tondelier",
+          "pct": 3
+        },
+        {
+          "candidate": "Glucksmann",
+          "pct": 13
+        },
+        {
+          "candidate": "Riner",
+          "pct": 2.5
+        },
+        {
+          "candidate": "de Villepin",
+          "pct": 3.5
+        },
+        {
+          "candidate": "Philippe",
+          "pct": 12
+        },
+        {
+          "candidate": "Retailleau",
+          "pct": 7
+        },
+        {
+          "candidate": "Dupont-Aignan",
+          "pct": 2
+        },
+        {
+          "candidate": "Le Pen",
+          "pct": 33.5
+        },
+        {
+          "candidate": "Zemmour",
+          "pct": 3.5
+        }
+      ]
+    },
+    {
+      "id": "E",
+      "label": "E: Attal + Retailleau",
+      "base": 9102,
+      "results": [
+        {
+          "candidate": "Arthaud",
+          "pct": 0.5
+        },
+        {
+          "candidate": "Mélenchon",
+          "pct": 17.5
+        },
+        {
+          "candidate": "Roussel",
+          "pct": 2
+        },
+        {
+          "candidate": "Tondelier",
+          "pct": 3
+        },
+        {
+          "candidate": "Glucksmann",
+          "pct": 14
+        },
+        {
+          "candidate": "Riner",
+          "pct": 3
+        },
+        {
+          "candidate": "de Villepin",
+          "pct": 4
+        },
+        {
+          "candidate": "Attal",
+          "pct": 7.5
+        },
+        {
+          "candidate": "Retailleau",
+          "pct": 9
+        },
+        {
+          "candidate": "Dupont-Aignan",
+          "pct": 2
+        },
+        {
+          "candidate": "Le Pen",
+          "pct": 34
+        },
+        {
+          "candidate": "Zemmour",
+          "pct": 3.5
+        }
+      ]
+    }
+  ]
+}

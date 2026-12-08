@@ -1,0 +1,10 @@
+{
+  "as_of": "2026-12-08",
+  "recorded_at": "2026-12-08",
+  "kind": "initial_monitoring_check",
+  "enef_wave": "enef-2026-w4",
+  "supplementary": [
+    "harris-2026-12-06"
+  ],
+  "note": "No newer ENEF wave found; existing December wave retained."
+}

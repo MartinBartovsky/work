@@ -1,0 +1,126 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-12-08",
+  "history_start": "2026-09-01",
+  "waves": [
+    {
+      "id": "enef-2026-w3",
+      "layer": "enef",
+      "published_at": "2026-09-13",
+      "path": "waves/enef-2026-w3.json",
+      "revision": 1
+    },
+    {
+      "id": "enef-2026-w4",
+      "layer": "enef",
+      "published_at": "2026-12-06",
+      "path": "waves/enef-2026-w4.json",
+      "revision": 1
+    },
+    {
+      "id": "harris-2026-12-06",
+      "layer": "supplementary",
+      "published_at": "2026-12-06",
+      "path": "waves/harris-2026-12-06.json",
+      "revision": 1
+    }
+  ],
+  "snapshots": [
+    {
+      "as_of": "2026-09-06",
+      "path": "snapshots/2026-09-06.json",
+      "enef_wave": null,
+      "kind": "retrospective_weekly_pointer"
+    },
+    {
+      "as_of": "2026-09-13",
+      "path": "snapshots/2026-09-13.json",
+      "enef_wave": "enef-2026-w3",
+      "kind": "retrospective_weekly_pointer"
+    },
+    {
+      "as_of": "2026-09-20",
+      "path": "snapshots/2026-09-20.json",
+      "enef_wave": "enef-2026-w3",
+      "kind": "retrospective_weekly_pointer"
+    },
+    {
+      "as_of": "2026-09-27",
+      "path": "snapshots/2026-09-27.json",
+      "enef_wave": "enef-2026-w3",
+      "kind": "retrospective_weekly_pointer"
+    },
+    {
+      "as_of": "2026-10-04",
+      "path": "snapshots/2026-10-04.json",
+      "enef_wave": "enef-2026-w3",
+      "kind": "retrospective_weekly_pointer"
+    },
+    {
+      "as_of": "2026-10-11",
+      "path": "snapshots/2026-10-11.json",
+      "enef_wave": "enef-2026-w3",
+      "kind": "retrospective_weekly_pointer"
+    },
+    {
+      "as_of": "2026-10-18",
+      "path": "snapshots/2026-10-18.json",
+      "enef_wave": "enef-2026-w3",
+      "kind": "retrospective_weekly_pointer"
+    },
+    {
+      "as_of": "2026-10-25",
+      "path": "snapshots/2026-10-25.json",
+      "enef_wave": "enef-2026-w3",
+      "kind": "retrospective_weekly_pointer"
+    },
+    {
+      "as_of": "2026-11-01",
+      "path": "snapshots/2026-11-01.json",
+      "enef_wave": "enef-2026-w3",
+      "kind": "retrospective_weekly_pointer"
+    },
+    {
+      "as_of": "2026-11-08",
+      "path": "snapshots/2026-11-08.json",
+      "enef_wave": "enef-2026-w3",
+      "kind": "retrospective_weekly_pointer"
+    },
+    {
+      "as_of": "2026-11-15",
+      "path": "snapshots/2026-11-15.json",
+      "enef_wave": "enef-2026-w3",
+      "kind": "retrospective_weekly_pointer"
+    },
+    {
+      "as_of": "2026-11-22",
+      "path": "snapshots/2026-11-22.json",
+      "enef_wave": "enef-2026-w3",
+      "kind": "retrospective_weekly_pointer"
+    },
+    {
+      "as_of": "2026-11-29",
+      "path": "snapshots/2026-11-29.json",
+      "enef_wave": "enef-2026-w3",
+      "kind": "retrospective_weekly_pointer"
+    },
+    {
+      "as_of": "2026-12-06",
+      "path": "snapshots/2026-12-06.json",
+      "enef_wave": "enef-2026-w4",
+      "kind": "retrospective_weekly_pointer"
+    },
+    {
+      "as_of": "2026-12-08",
+      "path": "snapshots/2026-12-08.json",
+      "enef_wave": "enef-2026-w4",
+      "kind": "initial_monitoring_check"
+    }
+  ],
+  "latest_enef": "enef-2026-w4",
+  "limitations": [
+    "Historical pointers reconstructed on 2026-12-08; no fabricated weekly measurements.",
+    "Scenario letters are local to each wave; candidate lists differ; no directly comparable field between September and December.",
+    "Supplementary coverage partial. PDF screenshots failed; primary text verified."
+  ]
+}

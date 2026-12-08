@@ -21,3 +21,7 @@ Run `node ideology-transitions.js`. See [methodology addendum](methodology-v02.m
 ## Interactive Electoral Observatory (v0.3)
 
 [Open/download the standalone HTML dashboard](dashboard.html). GitHub file preview does not execute JavaScript; download the file and open it locally, or serve this directory as a static site. No external dependencies or network calls. The previous SVGs remain as historical snapshots. See [dashboard methodology](methodology-v03.md) and [dashboard data](data/dashboard-v03.json).
+
+## Longitudinal history (8 December 2026)
+
+[Live dashboard](https://martinbartovsky.github.io/work/dataviz/france-2027/dashboard.html) · [Manifest](data/manifest.json) · [History methodology](methodology-history.md). ENEF September and December scenario observations, weekly retrospective pointers and one separate Harris scenario. No interpolation.

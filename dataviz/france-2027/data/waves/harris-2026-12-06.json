@@ -1,0 +1,85 @@
+{
+  "id": "harris-2026-12-06",
+  "layer": "supplementary",
+  "revision": 1,
+  "fieldwork_start": "2026-12-02",
+  "fieldwork_end": "2026-12-03",
+  "published_at": "2026-12-06",
+  "recorded_at": "2026-12-08",
+  "sample": 2435,
+  "registered": 2103,
+  "source_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10414-pres-iv-toluna-harris-interactive-rtl-6-decembre.pdf",
+  "source_page": 41,
+  "denominator": "Registered voters certain to vote and expressing a first-round vote intention",
+  "scenarios": [
+    {
+      "id": "A",
+      "label": "Attal + Philippe + Tondelier (selected published hypothesis only)",
+      "base": 1415,
+      "results": [
+        {
+          "candidate": "Arthaud",
+          "pct": 1
+        },
+        {
+          "candidate": "Mélenchon",
+          "pct": 17
+        },
+        {
+          "candidate": "Roussel",
+          "pct": 1
+        },
+        {
+          "candidate": "Tondelier",
+          "pct": 1
+        },
+        {
+          "candidate": "Glucksmann",
+          "pct": 9
+        },
+        {
+          "candidate": "Attal",
+          "pct": 5
+        },
+        {
+          "candidate": "Philippe",
+          "pct": 6
+        },
+        {
+          "candidate": "de Villepin",
+          "pct": 2
+        },
+        {
+          "candidate": "Lisnard",
+          "pct": 16
+        },
+        {
+          "candidate": "Retailleau",
+          "pct": 4
+        },
+        {
+          "candidate": "Dupont-Aignan",
+          "pct": 1
+        },
+        {
+          "candidate": "Le Pen",
+          "pct": 31
+        },
+        {
+          "candidate": "Zemmour",
+          "pct": 5
+        },
+        {
+          "candidate": "Riner",
+          "pct": 1
+        }
+      ]
+    }
+  ],
+  "institute": "Toluna Harris Interactive for M6, RTL and L’Express",
+  "reported_margin_pp": [
+    1.4,
+    2.9
+  ],
+  "coverage": "One verified scenario only; not full survey."
+}
