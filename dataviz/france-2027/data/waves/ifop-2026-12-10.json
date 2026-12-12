@@ -1,0 +1,236 @@
+{
+  "id": "ifop-2026-12-10",
+  "layer": "supplementary",
+  "institute": "Ifop-Fiducial",
+  "revision": 1,
+  "fieldwork_start": "2026-12-07",
+  "fieldwork_end": "2026-12-09",
+  "published_at": "2026-12-10",
+  "recorded_at": "2026-12-12",
+  "sample": 2020,
+  "registered": 1884,
+  "source_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10423-pres-iv-ifop-lci-10-decembre.pdf",
+  "denominator": "Registered voters certain to vote and expressing a vote intention",
+  "scenarios": [
+    {
+      "id": "A",
+      "label": "Expanded field",
+      "base": 1197,
+      "round": 1,
+      "source_page": 2,
+      "results": [
+        {
+          "candidate": "Arthaud",
+          "pct": null,
+          "reported": "-"
+        },
+        {
+          "candidate": "Mélenchon",
+          "pct": 18
+        },
+        {
+          "candidate": "Roussel",
+          "pct": 2
+        },
+        {
+          "candidate": "Tondelier",
+          "pct": 1.5
+        },
+        {
+          "candidate": "Glucksmann",
+          "pct": 10
+        },
+        {
+          "candidate": "Attal",
+          "pct": 3
+        },
+        {
+          "candidate": "Philippe",
+          "pct": 7
+        },
+        {
+          "candidate": "de Villepin",
+          "pct": 1.5
+        },
+        {
+          "candidate": "Retailleau",
+          "pct": 2
+        },
+        {
+          "candidate": "Lisnard",
+          "pct": 17
+        },
+        {
+          "candidate": "Dupont-Aignan",
+          "pct": 1.5
+        },
+        {
+          "candidate": "Le Pen",
+          "pct": 31
+        },
+        {
+          "candidate": "Zemmour",
+          "pct": 3
+        },
+        {
+          "candidate": "Polony",
+          "pct": 1
+        },
+        {
+          "candidate": "Riner",
+          "pct": 1.5
+        }
+      ]
+    },
+    {
+      "id": "B",
+      "label": "Philippe + Lisnard",
+      "base": 1178,
+      "round": 1,
+      "source_page": 4,
+      "results": [
+        {
+          "candidate": "Arthaud",
+          "pct": 0.5
+        },
+        {
+          "candidate": "Mélenchon",
+          "pct": 18.5
+        },
+        {
+          "candidate": "Roussel",
+          "pct": 2
+        },
+        {
+          "candidate": "Glucksmann",
+          "pct": 12
+        },
+        {
+          "candidate": "Philippe",
+          "pct": 9
+        },
+        {
+          "candidate": "de Villepin",
+          "pct": 3
+        },
+        {
+          "candidate": "Lisnard",
+          "pct": 19
+        },
+        {
+          "candidate": "Dupont-Aignan",
+          "pct": 1
+        },
+        {
+          "candidate": "Le Pen",
+          "pct": 32
+        },
+        {
+          "candidate": "Zemmour",
+          "pct": 3
+        }
+      ]
+    },
+    {
+      "id": "C",
+      "label": "Philippe only (right/centre)",
+      "base": 1137,
+      "round": 1,
+      "source_page": 4,
+      "results": [
+        {
+          "candidate": "Arthaud",
+          "pct": 1
+        },
+        {
+          "candidate": "Mélenchon",
+          "pct": 20
+        },
+        {
+          "candidate": "Roussel",
+          "pct": 3.5
+        },
+        {
+          "candidate": "Glucksmann",
+          "pct": 15.5
+        },
+        {
+          "candidate": "Philippe",
+          "pct": 17
+        },
+        {
+          "candidate": "Dupont-Aignan",
+          "pct": 3
+        },
+        {
+          "candidate": "Le Pen",
+          "pct": 35
+        },
+        {
+          "candidate": "Zemmour",
+          "pct": 5
+        }
+      ]
+    },
+    {
+      "id": "D",
+      "label": "Lisnard only (right/centre)",
+      "base": 1155,
+      "round": 1,
+      "source_page": 5,
+      "results": [
+        {
+          "candidate": "Arthaud",
+          "pct": 0.5
+        },
+        {
+          "candidate": "Mélenchon",
+          "pct": 21
+        },
+        {
+          "candidate": "Roussel",
+          "pct": 3
+        },
+        {
+          "candidate": "Glucksmann",
+          "pct": 15
+        },
+        {
+          "candidate": "Lisnard",
+          "pct": 23
+        },
+        {
+          "candidate": "Dupont-Aignan",
+          "pct": 2
+        },
+        {
+          "candidate": "Le Pen",
+          "pct": 32
+        },
+        {
+          "candidate": "Zemmour",
+          "pct": 3.5
+        }
+      ]
+    },
+    {
+      "id": "R2-1",
+      "label": "Mélenchon / Le Pen",
+      "base": 956,
+      "round": 2,
+      "source_page": 5,
+      "results": [
+        {
+          "candidate": "Mélenchon",
+          "pct": 33
+        },
+        {
+          "candidate": "Le Pen",
+          "pct": 67
+        }
+      ]
+    }
+  ],
+  "validation": "Primary report or official notice indexed text checked; screenshot/full PDF access failed. No imputations.",
+  "coverage": "Selected verified scenarios; additional notice tables pending."
+}

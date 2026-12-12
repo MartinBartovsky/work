@@ -1,0 +1,199 @@
+{
+  "id": "opinionway-2026-12-10",
+  "layer": "supplementary",
+  "institute": "OpinionWay for Les Echos and Radio Classique",
+  "revision": 1,
+  "fieldwork_start": "2026-12-08",
+  "fieldwork_end": "2026-12-09",
+  "published_at": "2026-12-10",
+  "recorded_at": "2026-12-12",
+  "sample": 1014,
+  "registered": 944,
+  "source_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10424-pres-presitrack-vague-5-opinionway-10-decembre.pdf",
+  "denominator": "Registered voters certain to vote (9–10), expressing a vote intention; published column",
+  "scenarios": [
+    {
+      "id": "A",
+      "label": "Attal + Philippe",
+      "base": 614,
+      "round": 1,
+      "source_page": 13,
+      "results": [
+        {
+          "candidate": "Arthaud",
+          "pct": 1
+        },
+        {
+          "candidate": "Mélenchon",
+          "pct": 18
+        },
+        {
+          "candidate": "Roussel",
+          "pct": 1
+        },
+        {
+          "candidate": "Tondelier",
+          "pct": 1
+        },
+        {
+          "candidate": "Glucksmann",
+          "pct": 12
+        },
+        {
+          "candidate": "Attal",
+          "pct": 2
+        },
+        {
+          "candidate": "Philippe",
+          "pct": 7
+        },
+        {
+          "candidate": "de Villepin",
+          "pct": 1
+        },
+        {
+          "candidate": "Retailleau",
+          "pct": 3
+        },
+        {
+          "candidate": "Lisnard",
+          "pct": 16
+        },
+        {
+          "candidate": "Dupont-Aignan",
+          "pct": 1
+        },
+        {
+          "candidate": "Le Pen",
+          "pct": 34
+        },
+        {
+          "candidate": "Zemmour",
+          "pct": 3
+        },
+        {
+          "candidate": "Riner",
+          "pct": null,
+          "reported": "<1"
+        }
+      ]
+    },
+    {
+      "id": "B",
+      "label": "Philippe as centre candidate",
+      "base": 598,
+      "round": 1,
+      "source_page": 14,
+      "results": [
+        {
+          "candidate": "Arthaud",
+          "pct": 1
+        },
+        {
+          "candidate": "Mélenchon",
+          "pct": 17
+        },
+        {
+          "candidate": "Roussel",
+          "pct": 1
+        },
+        {
+          "candidate": "Tondelier",
+          "pct": 1
+        },
+        {
+          "candidate": "Glucksmann",
+          "pct": 12
+        },
+        {
+          "candidate": "Philippe",
+          "pct": 9
+        },
+        {
+          "candidate": "de Villepin",
+          "pct": 2
+        },
+        {
+          "candidate": "Retailleau",
+          "pct": 3
+        },
+        {
+          "candidate": "Lisnard",
+          "pct": 16
+        },
+        {
+          "candidate": "Dupont-Aignan",
+          "pct": 1
+        },
+        {
+          "candidate": "Le Pen",
+          "pct": 34
+        },
+        {
+          "candidate": "Zemmour",
+          "pct": 3
+        },
+        {
+          "candidate": "Riner",
+          "pct": null,
+          "reported": "<1"
+        }
+      ]
+    },
+    {
+      "id": "C",
+      "label": "Philippe + Lisnard, no Attal/Retailleau/Tondelier",
+      "base": 614,
+      "round": 1,
+      "source_page": 15,
+      "results": [
+        {
+          "candidate": "Arthaud",
+          "pct": 1
+        },
+        {
+          "candidate": "Mélenchon",
+          "pct": 18
+        },
+        {
+          "candidate": "Roussel",
+          "pct": 2
+        },
+        {
+          "candidate": "Glucksmann",
+          "pct": 12
+        },
+        {
+          "candidate": "Philippe",
+          "pct": 8
+        },
+        {
+          "candidate": "de Villepin",
+          "pct": 2
+        },
+        {
+          "candidate": "Lisnard",
+          "pct": 18
+        },
+        {
+          "candidate": "Dupont-Aignan",
+          "pct": 1
+        },
+        {
+          "candidate": "Le Pen",
+          "pct": 35
+        },
+        {
+          "candidate": "Zemmour",
+          "pct": 3
+        },
+        {
+          "candidate": "Riner",
+          "pct": null,
+          "reported": "<1"
+        }
+      ]
+    }
+  ],
+  "validation": "Primary report or official notice indexed text checked; screenshot/full PDF access failed. No imputations."
+}

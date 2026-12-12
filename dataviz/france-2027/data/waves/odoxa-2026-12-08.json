@@ -1,0 +1,241 @@
+{
+  "id": "odoxa-2026-12-08",
+  "layer": "supplementary",
+  "institute": "Odoxa",
+  "revision": 1,
+  "fieldwork_start": "2026-12-02",
+  "fieldwork_end": "2026-12-03",
+  "published_at": "2026-12-08",
+  "recorded_at": "2026-12-12",
+  "sample": 1302,
+  "registered": 1202,
+  "source_url": "https://www.odoxa.fr/wp-content/uploads/2026/12/Odoxa-pour-la-Presse-Regionale-Public-Senat-et-le-Nouvel-Obs-Intentions-de-vote-a-lelection-presidentielle-de-2027.pdf",
+  "denominator": "Registered voters intending to vote and expressing a vote intention",
+  "scenarios": [
+    {
+      "id": "A",
+      "label": "Philippe + Lisnard",
+      "base": 929,
+      "round": 1,
+      "source_page": 12,
+      "results": [
+        {
+          "candidate": "Arthaud",
+          "pct": 0.5
+        },
+        {
+          "candidate": "Mélenchon",
+          "pct": 19.5
+        },
+        {
+          "candidate": "Roussel",
+          "pct": 1
+        },
+        {
+          "candidate": "Tondelier",
+          "pct": 2
+        },
+        {
+          "candidate": "Glucksmann",
+          "pct": 11.5
+        },
+        {
+          "candidate": "Philippe",
+          "pct": 9
+        },
+        {
+          "candidate": "Lisnard",
+          "pct": 17.5
+        },
+        {
+          "candidate": "Dupont-Aignan",
+          "pct": 2
+        },
+        {
+          "candidate": "Le Pen",
+          "pct": 30.5
+        },
+        {
+          "candidate": "Zemmour",
+          "pct": 3.5
+        },
+        {
+          "candidate": "Riner",
+          "pct": 3
+        }
+      ]
+    },
+    {
+      "id": "B",
+      "label": "Philippe only (right/centre)",
+      "base": 881,
+      "round": 1,
+      "source_page": 16,
+      "results": [
+        {
+          "candidate": "Arthaud",
+          "pct": 1
+        },
+        {
+          "candidate": "Mélenchon",
+          "pct": 21
+        },
+        {
+          "candidate": "Roussel",
+          "pct": 1
+        },
+        {
+          "candidate": "Tondelier",
+          "pct": 1.5
+        },
+        {
+          "candidate": "Glucksmann",
+          "pct": 13
+        },
+        {
+          "candidate": "Philippe",
+          "pct": 15.5
+        },
+        {
+          "candidate": "Dupont-Aignan",
+          "pct": 2
+        },
+        {
+          "candidate": "Le Pen",
+          "pct": 37
+        },
+        {
+          "candidate": "Zemmour",
+          "pct": 5
+        },
+        {
+          "candidate": "Riner",
+          "pct": 3
+        }
+      ]
+    },
+    {
+      "id": "C",
+      "label": "Lisnard only (right/centre)",
+      "base": 889,
+      "round": 1,
+      "source_page": 18,
+      "results": [
+        {
+          "candidate": "Arthaud",
+          "pct": 1
+        },
+        {
+          "candidate": "Mélenchon",
+          "pct": 21
+        },
+        {
+          "candidate": "Roussel",
+          "pct": 1
+        },
+        {
+          "candidate": "Tondelier",
+          "pct": 1.5
+        },
+        {
+          "candidate": "Glucksmann",
+          "pct": 14
+        },
+        {
+          "candidate": "Lisnard",
+          "pct": 20
+        },
+        {
+          "candidate": "Dupont-Aignan",
+          "pct": 2
+        },
+        {
+          "candidate": "Le Pen",
+          "pct": 31.5
+        },
+        {
+          "candidate": "Zemmour",
+          "pct": 4.5
+        },
+        {
+          "candidate": "Riner",
+          "pct": 3.5
+        }
+      ]
+    },
+    {
+      "id": "R2-1",
+      "label": "Philippe / Le Pen",
+      "base": 841,
+      "round": 2,
+      "source_page": 6,
+      "results": [
+        {
+          "candidate": "Philippe",
+          "pct": 46.5
+        },
+        {
+          "candidate": "Le Pen",
+          "pct": 53.5
+        }
+      ]
+    },
+    {
+      "id": "R2-2",
+      "label": "Mélenchon / Le Pen",
+      "base": 770,
+      "round": 2,
+      "source_page": 6,
+      "results": [
+        {
+          "candidate": "Mélenchon",
+          "pct": 36
+        },
+        {
+          "candidate": "Le Pen",
+          "pct": 64
+        }
+      ]
+    },
+    {
+      "id": "R2-3",
+      "label": "Lisnard / Le Pen",
+      "base": 774,
+      "round": 2,
+      "source_page": 6,
+      "results": [
+        {
+          "candidate": "Lisnard",
+          "pct": 53
+        },
+        {
+          "candidate": "Le Pen",
+          "pct": 47
+        }
+      ]
+    },
+    {
+      "id": "R2-4",
+      "label": "Glucksmann / Le Pen",
+      "base": 868,
+      "round": 2,
+      "source_page": 6,
+      "results": [
+        {
+          "candidate": "Glucksmann",
+          "pct": 46
+        },
+        {
+          "candidate": "Le Pen",
+          "pct": 54
+        }
+      ]
+    }
+  ],
+  "validation": "Primary report or official notice indexed text checked; screenshot/full PDF access failed. No imputations.",
+  "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10419-pres-iv-odoxa-8-decembre.pdf",
+  "reported_margin_pp": [
+    1.4,
+    3.3
+  ]
+}

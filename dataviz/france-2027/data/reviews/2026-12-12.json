@@ -1,0 +1,41 @@
+{
+  "as_of": "2026-12-12",
+  "registry": "https://www.commission-des-sondages.fr/medias/dossiers/view/2026",
+  "entries": [
+    {
+      "id": 10419,
+      "institute": "Odoxa",
+      "status": "imported",
+      "url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10419-pres-iv-odoxa-8-decembre.pdf"
+    },
+    {
+      "id": 10423,
+      "institute": "IFOP",
+      "status": "partial verified scenarios",
+      "url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10423-pres-iv-ifop-lci-10-decembre.pdf"
+    },
+    {
+      "id": 10424,
+      "institute": "OpinionWay",
+      "status": "three first-round scenarios imported",
+      "url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10424-pres-presitrack-vague-5-opinionway-10-decembre.pdf"
+    },
+    {
+      "id": 10422,
+      "institute": "Odoxa",
+      "status": "separate second-round release pending verification"
+    },
+    {
+      "id": 10420,
+      "institute": "Harris",
+      "status": "electoral potential, distinct metric; pending full tables",
+      "url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10420-pres-potentiel-electoral-toluna-harris-interactive-10-decembre.pdf"
+    },
+    {
+      "id": 10425,
+      "institute": "Verian",
+      "status": "candidate perception, distinct metric; pending full tables",
+      "url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10425-pres-barometre-stature-presidentielle-vague-8-verian-10-decembre.pdf"
+    }
+  ]
+}

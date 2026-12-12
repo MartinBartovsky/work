@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-08",
+  "updated_at": "2026-12-12",
   "history_start": "2026-09-01",
   "waves": [
     {
@@ -22,6 +22,27 @@
       "layer": "supplementary",
       "published_at": "2026-12-06",
       "path": "waves/harris-2026-12-06.json",
+      "revision": 1
+    },
+    {
+      "id": "odoxa-2026-12-08",
+      "layer": "supplementary",
+      "published_at": "2026-12-08",
+      "path": "waves/odoxa-2026-12-08.json",
+      "revision": 1
+    },
+    {
+      "id": "ifop-2026-12-10",
+      "layer": "supplementary",
+      "published_at": "2026-12-10",
+      "path": "waves/ifop-2026-12-10.json",
+      "revision": 1
+    },
+    {
+      "id": "opinionway-2026-12-10",
+      "layer": "supplementary",
+      "published_at": "2026-12-10",
+      "path": "waves/opinionway-2026-12-10.json",
       "revision": 1
     }
   ],
@@ -115,6 +136,12 @@
       "path": "snapshots/2026-12-08.json",
       "enef_wave": "enef-2026-w4",
       "kind": "initial_monitoring_check"
+    },
+    {
+      "as_of": "2026-12-12",
+      "path": "snapshots/2026-12-12.json",
+      "enef_wave": "enef-2026-w4",
+      "kind": "monitoring_check"
     }
   ],
   "latest_enef": "enef-2026-w4",
@@ -122,5 +149,8 @@
     "Historical pointers reconstructed on 2026-12-08; no fabricated weekly measurements.",
     "Scenario letters are local to each wave; candidate lists differ; no directly comparable field between September and December.",
     "Supplementary coverage partial. PDF screenshots failed; primary text verified."
+  ],
+  "source_reviews": [
+    "reviews/2026-12-12.json"
   ]
 }

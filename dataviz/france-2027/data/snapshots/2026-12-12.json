@@ -1,0 +1,13 @@
+{
+  "as_of": "2026-12-12",
+  "recorded_at": "2026-12-12",
+  "kind": "monitoring_check",
+  "enef_wave": "enef-2026-w4",
+  "supplementary": [
+    "harris-2026-12-06",
+    "odoxa-2026-12-08",
+    "ifop-2026-12-10",
+    "opinionway-2026-12-10"
+  ],
+  "note": "No newer ENEF identified; supplementary scenario observations are separate."
+}
