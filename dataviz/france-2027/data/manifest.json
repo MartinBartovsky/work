@@ -11,6 +11,94 @@
       "revision": 1
     },
     {
+      "id": "harris-2026-09-14",
+      "layer": "supplementary",
+      "published_at": "2026-09-14",
+      "path": "waves/harris-2026-09-14.json",
+      "revision": 1,
+      "verification": "primary_text_checked"
+    },
+    {
+      "id": "harris-2026-09-28",
+      "layer": "supplementary",
+      "published_at": "2026-09-28",
+      "path": "waves/harris-2026-09-28.json",
+      "revision": 1,
+      "verification": "primary_text_checked"
+    },
+    {
+      "id": "harris-2026-10-12",
+      "layer": "supplementary",
+      "published_at": "2026-10-12",
+      "path": "waves/harris-2026-10-12.json",
+      "revision": 1,
+      "verification": "secondary_crosscheck"
+    },
+    {
+      "id": "opinionway-2026-10-15",
+      "layer": "supplementary",
+      "published_at": "2026-10-15",
+      "path": "waves/opinionway-2026-10-15.json",
+      "revision": 1,
+      "verification": "secondary_unverified"
+    },
+    {
+      "id": "harris-2026-10-23",
+      "layer": "supplementary",
+      "published_at": "2026-10-23",
+      "path": "waves/harris-2026-10-23.json",
+      "revision": 1,
+      "verification": "primary_text_checked"
+    },
+    {
+      "id": "cluster17-2026-10-26",
+      "layer": "supplementary",
+      "published_at": "2026-10-26",
+      "path": "waves/cluster17-2026-10-26.json",
+      "revision": 1,
+      "verification": "secondary_unverified"
+    },
+    {
+      "id": "ifop-2026-11-03",
+      "layer": "supplementary",
+      "published_at": "2026-11-03",
+      "path": "waves/ifop-2026-11-03.json",
+      "revision": 1,
+      "verification": "secondary_unverified"
+    },
+    {
+      "id": "harris-2026-11-09",
+      "layer": "supplementary",
+      "published_at": "2026-11-09",
+      "path": "waves/harris-2026-11-09.json",
+      "revision": 1,
+      "verification": "primary_text_checked"
+    },
+    {
+      "id": "opinionway-2026-11-13",
+      "layer": "supplementary",
+      "published_at": "2026-11-13",
+      "path": "waves/opinionway-2026-11-13.json",
+      "revision": 1,
+      "verification": "secondary_unverified"
+    },
+    {
+      "id": "yougov-2026-11-19",
+      "layer": "supplementary",
+      "published_at": "2026-11-19",
+      "path": "waves/yougov-2026-11-19.json",
+      "revision": 1,
+      "verification": "secondary_unverified"
+    },
+    {
+      "id": "harris-2026-11-23",
+      "layer": "supplementary",
+      "published_at": "2026-11-23",
+      "path": "waves/harris-2026-11-23.json",
+      "revision": 1,
+      "verification": "primary_text_checked"
+    },
+    {
       "id": "enef-2026-w4",
       "layer": "enef",
       "published_at": "2026-12-06",
@@ -167,5 +255,20 @@
       "series": "supplementary"
     }
   ],
-  "migration_validation": "migration/ipf-validation-2026-12-12.json"
+  "migration_validation": "migration/ipf-validation-2026-12-12.json",
+  "historical_backfill": {
+    "as_of": "2026-12-12",
+    "scope": "2026-09-01 onward",
+    "coverage": "Partial. Harris six releases; other archived notices staged as opt-in secondary data.",
+    "archive_url": "https://www.data.gouv.fr/datasets/sondax-tous-les-sondages-dintentions-de-vote-election-presidentielle-2027",
+    "blocked": "Bulk CSV and several official notices inaccessible; screenshots failed; not exhaustive.",
+    "rejected": [
+      {
+        "id": "yougov-2026-11-19",
+        "scenario": "E",
+        "sum": 102,
+        "censored": 0
+      }
+    ]
+  }
 }

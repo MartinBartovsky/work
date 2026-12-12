@@ -1,0 +1,188 @@
+{
+  "id": "harris-2026-09-14",
+  "layer": "supplementary",
+  "institute": "Harris Interactive",
+  "revision": 1,
+  "fieldwork_start": "2026-09-08",
+  "fieldwork_end": "2026-09-10",
+  "published_at": "2026-09-14",
+  "recorded_at": "2026-12-12",
+  "sample": 2358,
+  "registered": 2052,
+  "source_url": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10263-pres-iv-toluna-harris-interactive-rtl-14-septembre.pdf",
+  "denominator": "Registered voters certain to vote and expressing a vote intention",
+  "scenarios": [
+    {
+      "id": "A",
+      "label": "Glucksmann + Attal + Philippe + Tondelier",
+      "base": 1339,
+      "round": 1,
+      "source_page": 35,
+      "results": [
+        {
+          "candidate": "Arthaud",
+          "pct": 1
+        },
+        {
+          "candidate": "Mélenchon",
+          "pct": 16
+        },
+        {
+          "candidate": "Roussel",
+          "pct": 2
+        },
+        {
+          "candidate": "Tondelier",
+          "pct": 3
+        },
+        {
+          "candidate": "Glucksmann",
+          "pct": 9
+        },
+        {
+          "candidate": "Attal",
+          "pct": 8
+        },
+        {
+          "candidate": "Philippe",
+          "pct": 14
+        },
+        {
+          "candidate": "Retailleau",
+          "pct": 7
+        },
+        {
+          "candidate": "Dupont-Aignan",
+          "pct": 2
+        },
+        {
+          "candidate": "Le Pen",
+          "pct": 33
+        },
+        {
+          "candidate": "Zemmour",
+          "pct": 5
+        }
+      ],
+      "validation": {
+        "numeric_sum": 100,
+        "censored_count": 0,
+        "base_known": true
+      }
+    },
+    {
+      "id": "B",
+      "label": "Glucksmann + Attal, no Philippe",
+      "base": 1304,
+      "round": 1,
+      "source_page": 41,
+      "results": [
+        {
+          "candidate": "Arthaud",
+          "pct": 2
+        },
+        {
+          "candidate": "Mélenchon",
+          "pct": 17
+        },
+        {
+          "candidate": "Roussel",
+          "pct": 2
+        },
+        {
+          "candidate": "Tondelier",
+          "pct": 3
+        },
+        {
+          "candidate": "Glucksmann",
+          "pct": 12
+        },
+        {
+          "candidate": "Attal",
+          "pct": 14
+        },
+        {
+          "candidate": "Retailleau",
+          "pct": 9
+        },
+        {
+          "candidate": "Dupont-Aignan",
+          "pct": 2
+        },
+        {
+          "candidate": "Le Pen",
+          "pct": 35
+        },
+        {
+          "candidate": "Zemmour",
+          "pct": 5
+        }
+      ],
+      "validation": {
+        "numeric_sum": 101,
+        "censored_count": 0,
+        "base_known": true
+      }
+    },
+    {
+      "id": "C",
+      "label": "Hollande + Attal, no Philippe",
+      "base": null,
+      "round": 1,
+      "source_page": 47,
+      "results": [
+        {
+          "candidate": "Arthaud",
+          "pct": 1
+        },
+        {
+          "candidate": "Mélenchon",
+          "pct": 17
+        },
+        {
+          "candidate": "Roussel",
+          "pct": 3
+        },
+        {
+          "candidate": "Tondelier",
+          "pct": 4
+        },
+        {
+          "candidate": "Attal",
+          "pct": 15
+        },
+        {
+          "candidate": "Retailleau",
+          "pct": 10
+        },
+        {
+          "candidate": "Dupont-Aignan",
+          "pct": 2
+        },
+        {
+          "candidate": "Le Pen",
+          "pct": 36
+        },
+        {
+          "candidate": "Zemmour",
+          "pct": 5
+        },
+        {
+          "candidate": "Hollande",
+          "pct": 7
+        }
+      ],
+      "validation": {
+        "numeric_sum": 100,
+        "censored_count": 0,
+        "base_known": false
+      }
+    }
+  ],
+  "commissioned_by": "M6 and RTL",
+  "reported_margin_pp": [
+    1.4,
+    2.9
+  ],
+  "verification": "primary_text_checked"
+}

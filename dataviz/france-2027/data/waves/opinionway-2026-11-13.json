@@ -1,0 +1,198 @@
+{
+  "id": "opinionway-2026-11-13",
+  "layer": "supplementary",
+  "institute": "OpinionWay for Les Echos and Radio Classique",
+  "revision": 1,
+  "fieldwork_start": "2026-11-09",
+  "fieldwork_end": "2026-11-10",
+  "published_at": "2026-11-13",
+  "recorded_at": "2026-12-12",
+  "sample": 1017,
+  "registered": 982,
+  "source_url": "https://www.commission-des-sondages.fr/notices/medias/fichiers/add/2396",
+  "denominator": "Registered voters expressing a voting intention; see notice for turnout filter.",
+  "scenarios": [
+    {
+      "id": "A",
+      "label": "Attal + Philippe + Lisnard",
+      "base": null,
+      "round": 1,
+      "source_page": null,
+      "results": [
+        {
+          "candidate": "Arthaud",
+          "pct": 1
+        },
+        {
+          "candidate": "Mélenchon",
+          "pct": 17
+        },
+        {
+          "candidate": "Roussel",
+          "pct": 1
+        },
+        {
+          "candidate": "Tondelier",
+          "pct": 3
+        },
+        {
+          "candidate": "Glucksmann",
+          "pct": 11
+        },
+        {
+          "candidate": "Attal",
+          "pct": 4
+        },
+        {
+          "candidate": "Philippe",
+          "pct": 11
+        },
+        {
+          "candidate": "Retailleau",
+          "pct": 4
+        },
+        {
+          "candidate": "Dupont-Aignan",
+          "pct": 1
+        },
+        {
+          "candidate": "Le Pen",
+          "pct": 34
+        },
+        {
+          "candidate": "Zemmour",
+          "pct": 3
+        },
+        {
+          "candidate": "Lisnard",
+          "pct": 10
+        }
+      ],
+      "validation": {
+        "numeric_sum": 100,
+        "censored_count": 0,
+        "base_known": false
+      }
+    },
+    {
+      "id": "B",
+      "label": "Attal + Lisnard",
+      "base": null,
+      "round": 1,
+      "source_page": null,
+      "results": [
+        {
+          "candidate": "Arthaud",
+          "pct": 1
+        },
+        {
+          "candidate": "Mélenchon",
+          "pct": 16
+        },
+        {
+          "candidate": "Roussel",
+          "pct": 1
+        },
+        {
+          "candidate": "Tondelier",
+          "pct": 3
+        },
+        {
+          "candidate": "Glucksmann",
+          "pct": 13
+        },
+        {
+          "candidate": "Attal",
+          "pct": 10
+        },
+        {
+          "candidate": "Retailleau",
+          "pct": 6
+        },
+        {
+          "candidate": "Dupont-Aignan",
+          "pct": 1
+        },
+        {
+          "candidate": "Le Pen",
+          "pct": 34
+        },
+        {
+          "candidate": "Zemmour",
+          "pct": 3
+        },
+        {
+          "candidate": "Lisnard",
+          "pct": 12
+        }
+      ],
+      "validation": {
+        "numeric_sum": 100,
+        "censored_count": 0,
+        "base_known": false
+      }
+    },
+    {
+      "id": "C",
+      "label": "Philippe + Lisnard",
+      "base": null,
+      "round": 1,
+      "source_page": null,
+      "results": [
+        {
+          "candidate": "Arthaud",
+          "pct": 1
+        },
+        {
+          "candidate": "Mélenchon",
+          "pct": 16
+        },
+        {
+          "candidate": "Roussel",
+          "pct": 2
+        },
+        {
+          "candidate": "Tondelier",
+          "pct": 3
+        },
+        {
+          "candidate": "Glucksmann",
+          "pct": 12
+        },
+        {
+          "candidate": "Philippe",
+          "pct": 12
+        },
+        {
+          "candidate": "Retailleau",
+          "pct": 4
+        },
+        {
+          "candidate": "Dupont-Aignan",
+          "pct": 2
+        },
+        {
+          "candidate": "Le Pen",
+          "pct": 34
+        },
+        {
+          "candidate": "Zemmour",
+          "pct": 3
+        },
+        {
+          "candidate": "Lisnard",
+          "pct": 11
+        }
+      ],
+      "validation": {
+        "numeric_sum": 100,
+        "censored_count": 0,
+        "base_known": false
+      }
+    }
+  ],
+  "commissioned_by": "Les Echos and Radio Classique",
+  "verification": "secondary_unverified",
+  "transcription_url": "https://www.allovote.com/sondages-presidentielle-2027/",
+  "coverage": "Secondary transcription linked to official notice; notice could not be opened. Exact scenario bases not verified, null."
+}

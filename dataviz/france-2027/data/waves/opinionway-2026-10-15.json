@@ -1,0 +1,187 @@
+{
+  "id": "opinionway-2026-10-15",
+  "layer": "supplementary",
+  "institute": "OpinionWay for Les Echos and Radio Classique",
+  "revision": 1,
+  "fieldwork_start": "2026-10-13",
+  "fieldwork_end": "2026-10-14",
+  "published_at": "2026-10-15",
+  "recorded_at": "2026-12-12",
+  "sample": 1001,
+  "registered": 978,
+  "source_url": "https://www.commission-des-sondages.fr/notices/medias/fichiers/add/2378",
+  "denominator": "Registered voters expressing a voting intention; see notice for turnout filter.",
+  "scenarios": [
+    {
+      "id": "A",
+      "label": "Attal + Philippe",
+      "base": null,
+      "round": 1,
+      "source_page": null,
+      "results": [
+        {
+          "candidate": "Arthaud",
+          "pct": null,
+          "reported": "<1"
+        },
+        {
+          "candidate": "Mélenchon",
+          "pct": 14
+        },
+        {
+          "candidate": "Roussel",
+          "pct": 3
+        },
+        {
+          "candidate": "Tondelier",
+          "pct": 3
+        },
+        {
+          "candidate": "Glucksmann",
+          "pct": 13
+        },
+        {
+          "candidate": "Attal",
+          "pct": 7
+        },
+        {
+          "candidate": "Philippe",
+          "pct": 12
+        },
+        {
+          "candidate": "Retailleau",
+          "pct": 7
+        },
+        {
+          "candidate": "Dupont-Aignan",
+          "pct": 2
+        },
+        {
+          "candidate": "Le Pen",
+          "pct": 35
+        },
+        {
+          "candidate": "Zemmour",
+          "pct": 4
+        }
+      ],
+      "validation": {
+        "numeric_sum": 100,
+        "censored_count": 1,
+        "base_known": false
+      }
+    },
+    {
+      "id": "B",
+      "label": "Attal only",
+      "base": null,
+      "round": 1,
+      "source_page": null,
+      "results": [
+        {
+          "candidate": "Arthaud",
+          "pct": 1
+        },
+        {
+          "candidate": "Mélenchon",
+          "pct": 15
+        },
+        {
+          "candidate": "Roussel",
+          "pct": 2
+        },
+        {
+          "candidate": "Tondelier",
+          "pct": 3
+        },
+        {
+          "candidate": "Glucksmann",
+          "pct": 16
+        },
+        {
+          "candidate": "Attal",
+          "pct": 11
+        },
+        {
+          "candidate": "Retailleau",
+          "pct": 9
+        },
+        {
+          "candidate": "Dupont-Aignan",
+          "pct": 2
+        },
+        {
+          "candidate": "Le Pen",
+          "pct": 37
+        },
+        {
+          "candidate": "Zemmour",
+          "pct": 4
+        }
+      ],
+      "validation": {
+        "numeric_sum": 100,
+        "censored_count": 0,
+        "base_known": false
+      }
+    },
+    {
+      "id": "C",
+      "label": "Philippe only",
+      "base": null,
+      "round": 1,
+      "source_page": null,
+      "results": [
+        {
+          "candidate": "Arthaud",
+          "pct": 1
+        },
+        {
+          "candidate": "Mélenchon",
+          "pct": 15
+        },
+        {
+          "candidate": "Roussel",
+          "pct": 2
+        },
+        {
+          "candidate": "Tondelier",
+          "pct": 3
+        },
+        {
+          "candidate": "Glucksmann",
+          "pct": 15
+        },
+        {
+          "candidate": "Philippe",
+          "pct": 15
+        },
+        {
+          "candidate": "Retailleau",
+          "pct": 8
+        },
+        {
+          "candidate": "Dupont-Aignan",
+          "pct": 2
+        },
+        {
+          "candidate": "Le Pen",
+          "pct": 35
+        },
+        {
+          "candidate": "Zemmour",
+          "pct": 4
+        }
+      ],
+      "validation": {
+        "numeric_sum": 100,
+        "censored_count": 0,
+        "base_known": false
+      }
+    }
+  ],
+  "commissioned_by": "Les Echos and Radio Classique",
+  "verification": "secondary_unverified",
+  "transcription_url": "https://www.allovote.com/sondages-presidentielle-2027/",
+  "coverage": "Secondary transcription linked to official notice; notice could not be opened. Exact scenario bases not verified, null."
+}

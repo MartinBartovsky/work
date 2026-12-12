@@ -1,0 +1,80 @@
+{
+  "id": "harris-2026-09-28",
+  "layer": "supplementary",
+  "institute": "Harris Interactive",
+  "revision": 1,
+  "fieldwork_start": "2026-09-22",
+  "fieldwork_end": "2026-09-24",
+  "published_at": "2026-09-28",
+  "recorded_at": "2026-12-12",
+  "sample": 2334,
+  "registered": 1974,
+  "source_url": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10277-pres-toluna-harris-interactive-rtl-28-septembre.pdf",
+  "denominator": "Registered voters certain to vote and expressing a vote intention",
+  "scenarios": [
+    {
+      "id": "A",
+      "label": "Glucksmann + Attal + Philippe + Tondelier",
+      "base": 1242,
+      "round": 1,
+      "source_page": 35,
+      "results": [
+        {
+          "candidate": "Arthaud",
+          "pct": 1
+        },
+        {
+          "candidate": "Mélenchon",
+          "pct": 17
+        },
+        {
+          "candidate": "Roussel",
+          "pct": 2
+        },
+        {
+          "candidate": "Tondelier",
+          "pct": 3
+        },
+        {
+          "candidate": "Glucksmann",
+          "pct": 10
+        },
+        {
+          "candidate": "Attal",
+          "pct": 5
+        },
+        {
+          "candidate": "Philippe",
+          "pct": 13
+        },
+        {
+          "candidate": "Retailleau",
+          "pct": 7
+        },
+        {
+          "candidate": "Dupont-Aignan",
+          "pct": 2
+        },
+        {
+          "candidate": "Le Pen",
+          "pct": 35
+        },
+        {
+          "candidate": "Zemmour",
+          "pct": 5
+        }
+      ],
+      "validation": {
+        "numeric_sum": 100,
+        "censored_count": 0,
+        "base_known": true
+      }
+    }
+  ],
+  "commissioned_by": "M6 and RTL",
+  "reported_margin_pp": [
+    1.4,
+    2.9
+  ],
+  "verification": "primary_text_checked"
+}

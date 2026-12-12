@@ -1,0 +1,245 @@
+{
+  "id": "harris-2026-11-23",
+  "layer": "supplementary",
+  "institute": "Harris Interactive",
+  "revision": 1,
+  "fieldwork_start": "2026-11-18",
+  "fieldwork_end": "2026-11-19",
+  "published_at": "2026-11-23",
+  "recorded_at": "2026-12-12",
+  "sample": 2378,
+  "registered": 2088,
+  "source_url": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10393-pres-iv-vague-10-toluna-harris-interactive-23-novembre.pdf",
+  "denominator": "Registered voters certain to vote and expressing a vote intention",
+  "scenarios": [
+    {
+      "id": "A",
+      "label": "Glucksmann + Attal + Philippe + Tondelier",
+      "base": 1460,
+      "round": 1,
+      "source_page": 38,
+      "results": [
+        {
+          "candidate": "Arthaud",
+          "pct": 1
+        },
+        {
+          "candidate": "Mélenchon",
+          "pct": 18
+        },
+        {
+          "candidate": "Roussel",
+          "pct": 1
+        },
+        {
+          "candidate": "Tondelier",
+          "pct": 1
+        },
+        {
+          "candidate": "Glucksmann",
+          "pct": 11
+        },
+        {
+          "candidate": "Attal",
+          "pct": 4
+        },
+        {
+          "candidate": "Philippe",
+          "pct": 9
+        },
+        {
+          "candidate": "Retailleau",
+          "pct": 4
+        },
+        {
+          "candidate": "Dupont-Aignan",
+          "pct": 1
+        },
+        {
+          "candidate": "Le Pen",
+          "pct": 31
+        },
+        {
+          "candidate": "Zemmour",
+          "pct": 3
+        },
+        {
+          "candidate": "de Villepin",
+          "pct": 1
+        },
+        {
+          "candidate": "Lisnard",
+          "pct": 11
+        },
+        {
+          "candidate": "Riner",
+          "pct": 4
+        }
+      ],
+      "validation": {
+        "numeric_sum": 100,
+        "censored_count": 0,
+        "base_known": true
+      }
+    },
+    {
+      "id": "B",
+      "label": "Philippe sole centre candidate",
+      "base": 1451,
+      "round": 1,
+      "source_page": 41,
+      "results": [
+        {
+          "candidate": "Arthaud",
+          "pct": 1
+        },
+        {
+          "candidate": "Mélenchon",
+          "pct": 19
+        },
+        {
+          "candidate": "Roussel",
+          "pct": 1
+        },
+        {
+          "candidate": "Tondelier",
+          "pct": 1
+        },
+        {
+          "candidate": "Glucksmann",
+          "pct": 11
+        },
+        {
+          "candidate": "Philippe",
+          "pct": 10
+        },
+        {
+          "candidate": "Retailleau",
+          "pct": 4
+        },
+        {
+          "candidate": "Dupont-Aignan",
+          "pct": 1
+        },
+        {
+          "candidate": "Le Pen",
+          "pct": 31
+        },
+        {
+          "candidate": "Zemmour",
+          "pct": 4
+        },
+        {
+          "candidate": "de Villepin",
+          "pct": 2
+        },
+        {
+          "candidate": "Lisnard",
+          "pct": 11
+        },
+        {
+          "candidate": "Riner",
+          "pct": 4
+        }
+      ],
+      "validation": {
+        "numeric_sum": 100,
+        "censored_count": 0,
+        "base_known": true
+      }
+    },
+    {
+      "id": "C",
+      "label": "Attal sole centre candidate",
+      "base": null,
+      "round": 1,
+      "source_page": 37,
+      "results": [
+        {
+          "candidate": "Arthaud",
+          "pct": 1
+        },
+        {
+          "candidate": "Mélenchon",
+          "pct": 19
+        },
+        {
+          "candidate": "Roussel",
+          "pct": 1
+        },
+        {
+          "candidate": "Tondelier",
+          "pct": 2
+        },
+        {
+          "candidate": "Glucksmann",
+          "pct": 11
+        },
+        {
+          "candidate": "Attal",
+          "pct": 7
+        },
+        {
+          "candidate": "Retailleau",
+          "pct": 5
+        },
+        {
+          "candidate": "Dupont-Aignan",
+          "pct": 1
+        },
+        {
+          "candidate": "Le Pen",
+          "pct": 30
+        },
+        {
+          "candidate": "Zemmour",
+          "pct": 4
+        },
+        {
+          "candidate": "de Villepin",
+          "pct": 2
+        },
+        {
+          "candidate": "Lisnard",
+          "pct": 12
+        },
+        {
+          "candidate": "Riner",
+          "pct": 5
+        }
+      ],
+      "validation": {
+        "numeric_sum": 100,
+        "censored_count": 0,
+        "base_known": false
+      }
+    },
+    {
+      "id": "R2-1",
+      "label": "Mélenchon / Le Pen",
+      "base": null,
+      "round": 2,
+      "results": [
+        {
+          "candidate": "Mélenchon",
+          "pct": 35
+        },
+        {
+          "candidate": "Le Pen",
+          "pct": 65
+        }
+      ],
+      "validation": {
+        "numeric_sum": 100,
+        "censored_count": 0,
+        "base_known": false
+      }
+    }
+  ],
+  "commissioned_by": "M6, RTL and L’Express",
+  "reported_margin_pp": [
+    1.4,
+    2.9
+  ],
+  "verification": "primary_text_checked"
+}

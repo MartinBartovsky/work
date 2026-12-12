@@ -1,0 +1,328 @@
+{
+  "id": "yougov-2026-11-19",
+  "layer": "supplementary",
+  "institute": "YouGov",
+  "revision": 1,
+  "fieldwork_start": "2026-11-12",
+  "fieldwork_end": "2026-11-17",
+  "published_at": "2026-11-19",
+  "recorded_at": "2026-12-12",
+  "sample": 1030,
+  "registered": 952,
+  "source_url": "https://www.commission-des-sondages.fr/notices/medias/fichiers/add/2410",
+  "denominator": "Registered voters expressing a voting intention; see notice for turnout filter.",
+  "scenarios": [
+    {
+      "id": "A",
+      "label": "Attal + Philippe + Lisnard",
+      "base": null,
+      "round": 1,
+      "source_page": null,
+      "results": [
+        {
+          "candidate": "Arthaud",
+          "pct": 1
+        },
+        {
+          "candidate": "Mélenchon",
+          "pct": 19
+        },
+        {
+          "candidate": "Roussel",
+          "pct": 2
+        },
+        {
+          "candidate": "Tondelier",
+          "pct": 4
+        },
+        {
+          "candidate": "Glucksmann",
+          "pct": 9
+        },
+        {
+          "candidate": "Attal",
+          "pct": 5
+        },
+        {
+          "candidate": "Philippe",
+          "pct": 8
+        },
+        {
+          "candidate": "Retailleau",
+          "pct": 6
+        },
+        {
+          "candidate": "Dupont-Aignan",
+          "pct": 2
+        },
+        {
+          "candidate": "Le Pen",
+          "pct": 32
+        },
+        {
+          "candidate": "Zemmour",
+          "pct": 3
+        },
+        {
+          "candidate": "Lisnard",
+          "pct": 9
+        }
+      ],
+      "validation": {
+        "numeric_sum": 100,
+        "censored_count": 0,
+        "base_known": false
+      }
+    },
+    {
+      "id": "B",
+      "label": "Attal + Lisnard",
+      "base": null,
+      "round": 1,
+      "source_page": null,
+      "results": [
+        {
+          "candidate": "Arthaud",
+          "pct": 1
+        },
+        {
+          "candidate": "Mélenchon",
+          "pct": 19
+        },
+        {
+          "candidate": "Roussel",
+          "pct": 2
+        },
+        {
+          "candidate": "Tondelier",
+          "pct": 6
+        },
+        {
+          "candidate": "Glucksmann",
+          "pct": 10
+        },
+        {
+          "candidate": "Attal",
+          "pct": 7
+        },
+        {
+          "candidate": "Retailleau",
+          "pct": 8
+        },
+        {
+          "candidate": "Dupont-Aignan",
+          "pct": 1
+        },
+        {
+          "candidate": "Le Pen",
+          "pct": 34
+        },
+        {
+          "candidate": "Zemmour",
+          "pct": 3
+        },
+        {
+          "candidate": "Lisnard",
+          "pct": 10
+        }
+      ],
+      "validation": {
+        "numeric_sum": 101,
+        "censored_count": 0,
+        "base_known": false
+      }
+    },
+    {
+      "id": "C",
+      "label": "Philippe + Lisnard",
+      "base": null,
+      "round": 1,
+      "source_page": null,
+      "results": [
+        {
+          "candidate": "Arthaud",
+          "pct": 1
+        },
+        {
+          "candidate": "Mélenchon",
+          "pct": 19
+        },
+        {
+          "candidate": "Roussel",
+          "pct": 3
+        },
+        {
+          "candidate": "Tondelier",
+          "pct": 4
+        },
+        {
+          "candidate": "Glucksmann",
+          "pct": 10
+        },
+        {
+          "candidate": "Philippe",
+          "pct": 9
+        },
+        {
+          "candidate": "Retailleau",
+          "pct": 7
+        },
+        {
+          "candidate": "Dupont-Aignan",
+          "pct": 2
+        },
+        {
+          "candidate": "Le Pen",
+          "pct": 33
+        },
+        {
+          "candidate": "Zemmour",
+          "pct": 3
+        },
+        {
+          "candidate": "Lisnard",
+          "pct": 10
+        }
+      ],
+      "validation": {
+        "numeric_sum": 101,
+        "censored_count": 0,
+        "base_known": false
+      }
+    },
+    {
+      "id": "D",
+      "label": "Philippe, no Lisnard or Tondelier",
+      "base": null,
+      "round": 1,
+      "source_page": null,
+      "results": [
+        {
+          "candidate": "Arthaud",
+          "pct": 1
+        },
+        {
+          "candidate": "Mélenchon",
+          "pct": 22
+        },
+        {
+          "candidate": "Roussel",
+          "pct": 3
+        },
+        {
+          "candidate": "Glucksmann",
+          "pct": 12
+        },
+        {
+          "candidate": "Philippe",
+          "pct": 16
+        },
+        {
+          "candidate": "Dupont-Aignan",
+          "pct": 2
+        },
+        {
+          "candidate": "Le Pen",
+          "pct": 40
+        },
+        {
+          "candidate": "Zemmour",
+          "pct": 4
+        }
+      ],
+      "validation": {
+        "numeric_sum": 100,
+        "censored_count": 0,
+        "base_known": false
+      }
+    },
+    {
+      "id": "R2-1",
+      "label": "Philippe / Le Pen",
+      "base": null,
+      "round": 2,
+      "results": [
+        {
+          "candidate": "Philippe",
+          "pct": 46
+        },
+        {
+          "candidate": "Le Pen",
+          "pct": 54
+        }
+      ],
+      "validation": {
+        "numeric_sum": 100,
+        "censored_count": 0,
+        "base_known": false
+      }
+    },
+    {
+      "id": "R2-2",
+      "label": "Glucksmann / Le Pen",
+      "base": null,
+      "round": 2,
+      "results": [
+        {
+          "candidate": "Glucksmann",
+          "pct": 42
+        },
+        {
+          "candidate": "Le Pen",
+          "pct": 58
+        }
+      ],
+      "validation": {
+        "numeric_sum": 100,
+        "censored_count": 0,
+        "base_known": false
+      }
+    },
+    {
+      "id": "R2-3",
+      "label": "Mélenchon / Le Pen",
+      "base": null,
+      "round": 2,
+      "results": [
+        {
+          "candidate": "Mélenchon",
+          "pct": 37
+        },
+        {
+          "candidate": "Le Pen",
+          "pct": 63
+        }
+      ],
+      "validation": {
+        "numeric_sum": 100,
+        "censored_count": 0,
+        "base_known": false
+      }
+    },
+    {
+      "id": "R2-4",
+      "label": "Attal / Le Pen",
+      "base": null,
+      "round": 2,
+      "results": [
+        {
+          "candidate": "Attal",
+          "pct": 45
+        },
+        {
+          "candidate": "Le Pen",
+          "pct": 55
+        }
+      ],
+      "validation": {
+        "numeric_sum": 100,
+        "censored_count": 0,
+        "base_known": false
+      }
+    }
+  ],
+  "commissioned_by": "Le HuffPost",
+  "verification": "secondary_unverified",
+  "transcription_url": "https://www.allovote.com/sondages-presidentielle-2027/",
+  "coverage": "Secondary transcription linked to official notice; notice could not be opened. Exact scenario bases not verified, null."
+}

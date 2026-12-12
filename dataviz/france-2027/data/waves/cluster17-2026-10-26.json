@@ -1,0 +1,186 @@
+{
+  "id": "cluster17-2026-10-26",
+  "layer": "supplementary",
+  "institute": "Cluster17",
+  "revision": 1,
+  "fieldwork_start": "2026-10-19",
+  "fieldwork_end": "2026-10-22",
+  "published_at": "2026-10-26",
+  "recorded_at": "2026-12-12",
+  "sample": 3000,
+  "registered": 2817,
+  "source_url": "https://www.commission-des-sondages.fr/notices/medias/fichiers/add/2361",
+  "denominator": "Registered voters expressing a voting intention; see notice for turnout filter.",
+  "scenarios": [
+    {
+      "id": "A",
+      "label": "Glucksmann + Philippe",
+      "base": null,
+      "round": 1,
+      "source_page": null,
+      "results": [
+        {
+          "candidate": "Arthaud",
+          "pct": 0.5
+        },
+        {
+          "candidate": "Mélenchon",
+          "pct": 18.5
+        },
+        {
+          "candidate": "Roussel",
+          "pct": 2
+        },
+        {
+          "candidate": "Tondelier",
+          "pct": 2
+        },
+        {
+          "candidate": "Glucksmann",
+          "pct": 13
+        },
+        {
+          "candidate": "Philippe",
+          "pct": 16
+        },
+        {
+          "candidate": "Retailleau",
+          "pct": 8
+        },
+        {
+          "candidate": "Dupont-Aignan",
+          "pct": 3
+        },
+        {
+          "candidate": "Le Pen",
+          "pct": 33
+        },
+        {
+          "candidate": "Zemmour",
+          "pct": 4
+        }
+      ],
+      "validation": {
+        "numeric_sum": 100,
+        "censored_count": 0,
+        "base_known": false
+      }
+    },
+    {
+      "id": "B",
+      "label": "Glucksmann + Attal",
+      "base": null,
+      "round": 1,
+      "source_page": null,
+      "results": [
+        {
+          "candidate": "Arthaud",
+          "pct": 0.5
+        },
+        {
+          "candidate": "Mélenchon",
+          "pct": 19.5
+        },
+        {
+          "candidate": "Roussel",
+          "pct": 2
+        },
+        {
+          "candidate": "Tondelier",
+          "pct": 2
+        },
+        {
+          "candidate": "Glucksmann",
+          "pct": 14
+        },
+        {
+          "candidate": "Attal",
+          "pct": 12
+        },
+        {
+          "candidate": "Retailleau",
+          "pct": 10
+        },
+        {
+          "candidate": "Dupont-Aignan",
+          "pct": 3.5
+        },
+        {
+          "candidate": "Le Pen",
+          "pct": 32.5
+        },
+        {
+          "candidate": "Zemmour",
+          "pct": 4
+        }
+      ],
+      "validation": {
+        "numeric_sum": 100,
+        "censored_count": 0,
+        "base_known": false
+      }
+    },
+    {
+      "id": "C",
+      "label": "Hollande + Philippe + Lisnard",
+      "base": null,
+      "round": 1,
+      "source_page": null,
+      "results": [
+        {
+          "candidate": "Arthaud",
+          "pct": 0.5
+        },
+        {
+          "candidate": "Mélenchon",
+          "pct": 19.5
+        },
+        {
+          "candidate": "Roussel",
+          "pct": 2
+        },
+        {
+          "candidate": "Tondelier",
+          "pct": 2.5
+        },
+        {
+          "candidate": "Philippe",
+          "pct": 17
+        },
+        {
+          "candidate": "Retailleau",
+          "pct": 7
+        },
+        {
+          "candidate": "Dupont-Aignan",
+          "pct": 3
+        },
+        {
+          "candidate": "Le Pen",
+          "pct": 30.5
+        },
+        {
+          "candidate": "Zemmour",
+          "pct": 3.5
+        },
+        {
+          "candidate": "Lisnard",
+          "pct": 8
+        },
+        {
+          "candidate": "Hollande",
+          "pct": 6.5
+        }
+      ],
+      "validation": {
+        "numeric_sum": 100,
+        "censored_count": 0,
+        "base_known": false
+      }
+    }
+  ],
+  "commissioned_by": "Politico",
+  "verification": "secondary_unverified",
+  "transcription_url": "https://www.allovote.com/sondages-presidentielle-2027/",
+  "coverage": "Secondary transcription linked to official notice; notice could not be opened. Exact scenario bases not verified, null."
+}
