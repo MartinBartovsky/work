@@ -152,5 +152,20 @@
   ],
   "source_reviews": [
     "reviews/2026-12-12.json"
-  ]
+  ],
+  "migration_observations": [
+    {
+      "id": "enef-2026-w3-A",
+      "path": "migration/enef-2026-w3-A.json",
+      "published_at": "2026-09-13",
+      "series": "enef"
+    },
+    {
+      "id": "ipsos-parisien-2026-10-24",
+      "path": "migration/ipsos-parisien-2026-10-24.json",
+      "published_at": "2026-10-24",
+      "series": "supplementary"
+    }
+  ],
+  "migration_validation": "migration/ipf-validation-2026-12-12.json"
 }

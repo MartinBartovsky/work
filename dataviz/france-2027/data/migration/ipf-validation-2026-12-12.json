@@ -1,0 +1,93 @@
+{
+  "as_of": "2026-12-12",
+  "status": "experimental_not_validated",
+  "method": "September prior; inferred origin mix via EM; December aggregate margins via IPF; new candidates seeded uniformly across origin groups. December cross-tab held out, not December marginal poll. Interval-aware error (integer ±0.5, <1 interval 0–1).",
+  "source_scenario": "ENEF September A",
+  "target_scenario": "ENEF December A",
+  "cells": 150,
+  "tests": [
+    {
+      "censor": 0.1,
+      "weights": [
+        0.25922002546681167,
+        0.016529909930519233,
+        0.04342024641331752,
+        0.002805504829108051,
+        0.2601914403855347,
+        0.04651129014773884,
+        0.05632394205775435,
+        0.013490003412483593,
+        0.23091298824396794,
+        0.0705946491127641
+      ],
+      "metrics": {
+        "mae": 1.352978127152179,
+        "rmse": 3.430072079123569,
+        "max": 23.937438487023233
+      },
+      "baseline": {
+        "mae": 2.012391646707433,
+        "rmse": 4.485268443949127,
+        "max": 29
+      },
+      "residual": 2.7755575615628914e-17
+    },
+    {
+      "censor": 0.5,
+      "weights": [
+        0.2604838400896979,
+        0.01655102205572036,
+        0.03946884211493512,
+        0.006660653307750672,
+        0.27594898792179584,
+        0.055625213309370404,
+        0.0009674832987495444,
+        0.017208558320882406,
+        0.25516021428783886,
+        0.071925185293259
+      ],
+      "metrics": {
+        "mae": 1.3404429803140987,
+        "rmse": 3.4587712374014643,
+        "max": 23.978968954025557
+      },
+      "baseline": {
+        "mae": 2.0104111478775817,
+        "rmse": 4.516245100379643,
+        "max": 29
+      },
+      "residual": 5.551115123125783e-17
+    },
+    {
+      "censor": 0.9,
+      "weights": [
+        0.2599000629885918,
+        0.012830210775198627,
+        0.034619235334139326,
+        0.010653082541864832,
+        0.27524872092417285,
+        0.057619504256506734,
+        0.003820513146196055,
+        0.015207382807767164,
+        0.26052257860248673,
+        0.06957870862307589
+      ],
+      "metrics": {
+        "mae": 1.342335477780109,
+        "rmse": 3.488177636395256,
+        "max": 24.033506821481588
+      },
+      "baseline": {
+        "mae": 2.0215626101164443,
+        "rmse": 4.552293870283372,
+        "max": 29
+      },
+      "residual": 6.938893903907228e-18
+    }
+  ],
+  "limitations": [
+    "Origin weights inferred rather than observed; ten source groups treated as closed population although actual survey also includes other origins/new voters.",
+    "Candidate field expanded by four; this is conditional calibration not a forecast or actual individual transition estimate.",
+    "No weekly reconstruction or extrapolation released; one conditional holdout and large local errors do not establish credibility."
+  ]
+}
